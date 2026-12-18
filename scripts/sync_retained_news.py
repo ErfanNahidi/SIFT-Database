@@ -2,25 +2,32 @@
 import argparse
 import json
 import os
+import subprocess
 import urllib.parse
-import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 
 def get_worker_json(api_url, path):
-    request = urllib.request.Request(
-        f"{api_url.rstrip('/')}{path}", headers={"Accept": "application/json"}, method="GET"
+    result = subprocess.run(
+        [
+            "curl", "-fsS", "--max-time", "90",
+            "-H", "Accept: application/json",
+            "-H", "User-Agent: SIFT-Database-Mirror/1.0",
+            f"{api_url.rstrip('/')}{path}",
+        ],
+        check=True,
+        capture_output=True,
+        timeout=100,
     )
-    with urllib.request.urlopen(request, timeout=60) as response:
-        return json.loads(response.read().decode("utf-8"))
+    return json.loads(result.stdout.decode("utf-8"))
 
 
 def fetch_worker_records(api_url):
     records = []
     cursor = None
     while True:
-        params = {"limit": "100"}
+        params = {"limit": "1"}
         if cursor:
             params["cursor"] = cursor
         path = f"/v1/records?{urllib.parse.urlencode(params)}"

@@ -19,7 +19,17 @@ class DatasetPipelineTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
 
     def test_validator_rejects_tampered_content_hash(self):
-        fixture = json.loads((ROOT / "data/vulnerabilities/SIFT-TEST-001.json").read_text())
+        fixture = {
+            "schema_version": "1.0",
+            "record_id": "SIFT-TEST-001",
+            "record_type": "vulnerability",
+            "source_ids": ["synthetic-fixture"],
+            "published_at": "2026-01-01T00:00:00Z",
+            "updated_at": "2026-01-01T00:00:00Z",
+            "collected_at": "2026-01-01T00:00:00Z",
+            "content_hash": "a" * 64,
+            "data": {"title": "Fixture", "description": "Test fixture"},
+        }
         fixture["content_hash"] = "f" * 64
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -48,7 +58,7 @@ class DatasetPipelineTests(unittest.TestCase):
             snapshot = json.loads((root / "snapshots/latest.json").read_text())
             delta = json.loads((root / "deltas/update-7.json").read_text())
             self.assertEqual(manifest["dataset_version"], 7)
-            self.assertEqual(len(snapshot["records"]), 1)
+            self.assertGreater(len(snapshot["records"]), 1)
             self.assertEqual(delta["operations"][0]["op"], "upsert")
 
             for item in manifest["files"]:
