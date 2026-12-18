@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sift.example/schema/intelligence.schema.json",
+  "title": "SIFT Intelligence Envelope",
+  "type": "object",
+  "required": ["schema_version", "record_id", "record_type", "source_ids", "published_at", "updated_at", "collected_at", "content_hash", "data"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "record_id": {"type": "string", "minLength": 3, "maxLength": 128},
+    "record_type": {"enum": ["vulnerability", "advisory"]},
+    "source_ids": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+    "published_at": {"type": "string", "format": "date-time"},
+    "updated_at": {"type": "string", "format": "date-time"},
+    "collected_at": {"type": "string", "format": "date-time"},
+    "content_hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "data": {"type": "object"}
+  },
+  "additionalProperties": false
+}

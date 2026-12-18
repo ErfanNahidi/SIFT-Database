@@ -1,0 +1,2 @@
+22667ed1c2ed14dbb391cf831a242ccf7c723481817ed16940dce1e0ab40ba32  snapshots/latest.json
+b914e4c03919aff167dd1c36c514e5c7eedcbcbb4bcb0055366bd5d0919f4eb9  deltas/update-1.json

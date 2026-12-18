@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "source_id": "nvd",
+      "name": "National Vulnerability Database",
+      "provider_url": "https://nvd.nist.gov/",
+      "api_url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+      "api_version": "2.0",
+      "notice": "This product uses data from the NVD API but is not endorsed or certified by the NVD.",
+      "redistribution_status": "verified-public-domain-notice-pending-license-review",
+      "recommended_request_spacing_seconds": 6,
+      "public_rate_limit_requests_per_30_seconds": 5,
+      "api_key_rate_limit_requests_per_30_seconds": 50,
+      "checked_at": "2026-12-18"
+    }
+  ]
+}

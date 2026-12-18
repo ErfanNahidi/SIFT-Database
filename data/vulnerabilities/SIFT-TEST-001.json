@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "record_id": "SIFT-TEST-001",
+  "record_type": "vulnerability",
+  "source_ids": ["synthetic-fixture"],
+  "published_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "collected_at": "2026-01-01T00:00:00Z",
+  "content_hash": "a3ee8e893295ed0ae27f615aee8fc5b49e835842046ff8f2f610920aad26050c",
+  "data": {
+    "title": "Synthetic parser validation fixture",
+    "description": "A clearly marked synthetic record used to validate the public dataset pipeline.",
+    "status": "known",
+    "severity": "unknown",
+    "cvss": null,
+    "affected_products": ["sift-test-product"],
+    "references": ["https://example.invalid/sift-test"]
+  }
+}

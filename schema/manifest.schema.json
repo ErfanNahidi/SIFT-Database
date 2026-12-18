@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sift.example/schema/manifest.schema.json",
+  "title": "SIFT Dataset Manifest",
+  "type": "object",
+  "required": ["dataset", "schema_version", "dataset_version", "generated_at", "checksum_algorithm", "latest_snapshot", "latest_delta", "minimum_client_version", "files"],
+  "properties": {
+    "dataset": {"const": "sift-intelligence"},
+    "schema_version": {"const": "1.0"},
+    "dataset_version": {"type": "integer", "minimum": 1},
+    "generated_at": {"type": "string", "format": "date-time"},
+    "checksum_algorithm": {"const": "sha256"},
+    "latest_snapshot": {"type": ["string", "null"]},
+    "latest_delta": {"type": ["string", "null"]},
+    "minimum_client_version": {"type": "integer", "minimum": 1},
+    "files": {"type": "array", "items": {"type": "object", "required": ["path", "size", "sha256"], "properties": {"path": {"type": "string"}, "size": {"type": "integer", "minimum": 0}, "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}}}}
+  },
+  "additionalProperties": false
+}

@@ -7,7 +7,7 @@ This repository boundary must contain only redistributable intelligence. It must
 ## MVP contents
 
 - JSON schemas for intelligence envelopes and vulnerability records
-- Synthetic test fixtures only; no production CVE data
+- Redistributable NVD vulnerability records and synthetic test fixtures
 - Deterministic snapshot and delta generation
 - SHA-256 manifest checksums
 - Schema and fixture validation
@@ -29,7 +29,11 @@ The NVD connector uses CVE API 2.0, paginated requests, retry/backoff and six-se
 
 Generated files are written to `snapshots/`, `deltas/` and `manifests/`.
 
+## Automated Cloudflare mirror
+
+Cloudflare Worker is the source of the intelligence records. `.github/workflows/nvd-retention.yml` runs at minutes 15 and 45, reads the retained records from its public API, mirrors them under `data/vulnerabilities/`, removes records no longer present or older than 30 days, rebuilds and validates the snapshot, then commits changes. The Android app reads `snapshots/latest.json` from this GitHub repository directly; normal app syncs do not call Cloudflare.
+
 ## Synthetic data policy
 
-Records under `data/` are test fixtures. Synthetic identifiers use `SIFT-TEST-*` and must never be presented as real advisories or CVE records.
+Only records with `SIFT-TEST-*` identifiers are synthetic fixtures. They must never be presented as real advisories or CVE records; Android ignores these fixtures.
 # SIFT-Intelligence-Database
