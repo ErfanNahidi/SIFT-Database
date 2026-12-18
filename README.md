@@ -36,4 +36,6 @@ Cloudflare Worker is the source of the intelligence records. `.github/workflows/
 ## Synthetic data policy
 
 Only records with `SIFT-TEST-*` identifiers are synthetic fixtures. They must never be presented as real advisories or CVE records; Android ignores these fixtures.
+
+`.github/CODEOWNERS` assigns source review to `@ErfanNahidi`. Enforce it with GitHub rulesets for `develop` (and `main` if used): require pull requests, code-owner approval, the dataset validation workflow, and signed commits; block force pushes and branch deletion. Restrict release tag creation and updates to trusted maintainers. CODEOWNERS alone does not prevent direct pushes until branch protection is enabled.
 # SIFT-Intelligence-Database
