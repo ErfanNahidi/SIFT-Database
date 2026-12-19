@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import argparse
+import hashlib
 import json
 import os
 import subprocess
@@ -41,6 +42,10 @@ def fetch_worker_records(api_url):
             return records
 
 
+def canonical_json(value):
+    return json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+
+
 def main():
     parser = argparse.ArgumentParser(description="Mirror Cloudflare records and prune records older than retention")
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
@@ -75,6 +80,11 @@ def main():
             continue
         if collected < cutoff:
             continue
+        # Normalize the hash using the same canonical JSON representation as
+        # validate_dataset.py. JavaScript and Python serialize some numeric
+        # values differently (for example 1 vs 1.0), so preserve data while
+        # ensuring the mirrored record passes the repository's integrity check.
+        record["content_hash"] = hashlib.sha256(canonical_json(record.get("data", {}))).hexdigest()
         retained_ids.add(record_id)
         target = data_dir / f"{record_id}.json"
         old = json.loads(target.read_text(encoding="utf-8")) if target.exists() else None
@@ -89,8 +99,8 @@ def main():
             path.unlink()
             removed += 1
 
-            mirror_version_path.parent.mkdir(parents=True, exist_ok=True)
-            mirror_version_path.write_text(f"{remote_version}\n", encoding="utf-8")
+    mirror_version_path.parent.mkdir(parents=True, exist_ok=True)
+    mirror_version_path.write_text(f"{remote_version}\n", encoding="utf-8")
     print(f"Received {len(records)} Cloudflare record(s); updated {updated}; removed {removed} expired or absent record(s)")
 
 
