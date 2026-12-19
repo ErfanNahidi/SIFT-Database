@@ -29,9 +29,14 @@ The NVD connector uses CVE API 2.0, paginated requests, retry/backoff and six-se
 
 Generated files are written to `snapshots/`, `deltas/` and `manifests/`.
 
+Mirrored records are stored by publication date to keep the repository navigable:
+`data/vulnerabilities/YYYY/MM/DD/CVE-ID.json` (and the same layout under
+`data/advisories/` for advisory records). The sync job relocates a record if its
+publication date changes; older records remain in the repository indefinitely.
+
 ## Automated Cloudflare mirror
 
-Cloudflare Worker is the source of the intelligence records. `.github/workflows/nvd-retention.yml` runs at minutes 15 and 45, reads retained records and Persian translations from separate API endpoints, mirrors them under `data/vulnerabilities/` and `translations/fa/latest.json`, and removes records no longer present or older than 30 days. It rebuilds the English snapshot only when English records change; translation-only updates do not alter the English dataset version. The Android app reads the English snapshot and fetches the Persian snapshot only when Persian is selected; normal app syncs do not call Cloudflare.
+Cloudflare Worker is the source of intelligence records. `.github/workflows/nvd-retention.yml` runs at minutes 15 and 45, reads all permanently retained records and Persian translations from separate API endpoints, and mirrors them under `data/vulnerabilities/` and `translations/fa/latest.json`. The mirror never deletes historical records based on age. It rebuilds the English snapshot only when English records change; translation-only updates do not alter the English dataset version. The Android app reads the English snapshot and fetches the Persian snapshot only when Persian is selected; normal app syncs do not call Cloudflare.
 
 ## Synthetic data policy
 

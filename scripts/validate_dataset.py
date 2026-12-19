@@ -3,7 +3,7 @@ import argparse
 import hashlib
 import json
 import sys
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 
 REQUIRED_ENVELOPE = {
@@ -43,6 +43,16 @@ def validate_record(record, path):
             parse_timestamp(record.get(field))
         except (TypeError, ValueError):
             errors.append(f"{path}: {field} must be an ISO-8601 timestamp")
+
+    if isinstance(record.get("published_at"), str) and record.get("record_type") in {"vulnerability", "advisory"}:
+        try:
+            published = date.fromisoformat(record["published_at"][:10])
+            category = "vulnerabilities" if record["record_type"] == "vulnerability" else "advisories"
+            expected = Path("data") / category / f"{published.year:04d}" / f"{published.month:02d}" / f"{published.day:02d}"
+            if Path(path).parent != expected:
+                errors.append(f"{path}: expected date-partitioned path under {expected.as_posix()}")
+        except ValueError:
+            errors.append(f"{path}: published_at must begin with a valid YYYY-MM-DD date")
 
     data = record.get("data")
     if not isinstance(data, dict):

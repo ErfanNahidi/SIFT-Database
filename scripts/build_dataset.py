@@ -26,7 +26,7 @@ def load_records(root):
         record = dict(record)
         record["content_hash"] = hashlib.sha256(canonical_json(record["data"])).hexdigest()
         records.append(record)
-    return records
+    return sorted(records, key=lambda record: record["record_id"])
 
 
 def main():
