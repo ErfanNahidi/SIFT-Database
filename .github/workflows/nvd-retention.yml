@@ -27,17 +27,29 @@ jobs:
           python-version: "3.12"
       - name: Pull retained records from Cloudflare
         run: python3 scripts/sync_retained_news.py --retention-days 30
+      - name: Pull Persian translations from Cloudflare
+        run: python3 scripts/sync_persian_translations.py
       - name: Check for dataset changes
         id: changes
         shell: bash
         run: |
-          if [[ -z "$(git status --porcelain -- data/vulnerabilities manifests/cloudflare-version.txt)" ]]; then
-            echo "changed=false" >> "$GITHUB_OUTPUT"
+          if [[ -n "$(git status --porcelain -- data/vulnerabilities manifests/cloudflare-version.txt)" ]]; then
+            echo "records_changed=true" >> "$GITHUB_OUTPUT"
           else
+            echo "records_changed=false" >> "$GITHUB_OUTPUT"
+          fi
+          if [[ -n "$(git status --porcelain -- translations/fa/latest.json)" ]]; then
+            echo "translations_changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "translations_changed=false" >> "$GITHUB_OUTPUT"
+          fi
+          if [[ "$(git status --porcelain -- data/vulnerabilities manifests/cloudflare-version.txt translations/fa/latest.json)" != "" ]]; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
           fi
       - name: Rebuild public dataset
-        if: steps.changes.outputs.changed == 'true'
+        if: steps.changes.outputs.records_changed == 'true'
         shell: bash
         run: |
           current=$(python3 -c 'import json; print(json.load(open("snapshots/latest.json"))["dataset_version"])')
@@ -50,7 +62,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data deltas manifests snapshots
+          git add data deltas manifests snapshots translations
           if git diff --cached --quiet; then
             echo "No dataset changes"
             exit 0

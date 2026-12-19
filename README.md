@@ -31,7 +31,7 @@ Generated files are written to `snapshots/`, `deltas/` and `manifests/`.
 
 ## Automated Cloudflare mirror
 
-Cloudflare Worker is the source of the intelligence records. `.github/workflows/nvd-retention.yml` runs at minutes 15 and 45, reads the retained records from its public API, mirrors them under `data/vulnerabilities/`, removes records no longer present or older than 30 days, rebuilds and validates the snapshot, then commits changes. The Android app reads `snapshots/latest.json` from this GitHub repository directly; normal app syncs do not call Cloudflare.
+Cloudflare Worker is the source of the intelligence records. `.github/workflows/nvd-retention.yml` runs at minutes 15 and 45, reads retained records and Persian translations from separate API endpoints, mirrors them under `data/vulnerabilities/` and `translations/fa/latest.json`, and removes records no longer present or older than 30 days. It rebuilds the English snapshot only when English records change; translation-only updates do not alter the English dataset version. The Android app reads the English snapshot and fetches the Persian snapshot only when Persian is selected; normal app syncs do not call Cloudflare.
 
 ## Synthetic data policy
 
