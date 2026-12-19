@@ -74,7 +74,7 @@ def main():
     mirror_version_path = args.root / "manifests" / "cloudflare-version.txt"
     if mirror_version_path.exists() and remote_version > 0:
         mirrored_version = mirror_version_path.read_text(encoding="utf-8").strip()
-        flat_record_files = list((args.root / "data" / "vulnerabilities").glob("*.json"))
+        flat_record_files = list((args.root / "data").glob("*/*.json"))
         if mirrored_version == str(remote_version) and not flat_record_files:
             print(f"Cloudflare dataset version {remote_version} is already mirrored")
             return

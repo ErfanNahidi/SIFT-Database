@@ -34,7 +34,7 @@ jobs:
         id: changes
         shell: bash
         run: |
-          if [[ -n "$(git status --porcelain -- data/vulnerabilities manifests/cloudflare-version.txt)" ]]; then
+          if [[ -n "$(git status --porcelain -- data manifests/cloudflare-version.txt)" ]]; then
             echo "records_changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "records_changed=false" >> "$GITHUB_OUTPUT"
@@ -44,7 +44,7 @@ jobs:
           else
             echo "translations_changed=false" >> "$GITHUB_OUTPUT"
           fi
-          if [[ "$(git status --porcelain -- data/vulnerabilities manifests/cloudflare-version.txt translations/fa/latest.json)" != "" ]]; then
+          if [[ "$(git status --porcelain -- data manifests/cloudflare-version.txt translations/fa/latest.json)" != "" ]]; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "changed=false" >> "$GITHUB_OUTPUT"
