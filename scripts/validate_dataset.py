@@ -61,6 +61,10 @@ def validate_record(record, path):
             errors.append(f"{path}: affected_products must be an array")
         if not isinstance(data.get("references"), list):
             errors.append(f"{path}: references must be an array")
+        if "affected_versions" in data and not isinstance(data["affected_versions"], list):
+            errors.append(f"{path}: affected_versions must be an array")
+        if "patch_info" in data and not isinstance(data["patch_info"], dict):
+            errors.append(f"{path}: patch_info must be an object")
 
     return errors
 

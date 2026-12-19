@@ -97,12 +97,32 @@ def normalize_nvd_item(item, collected_at):
             break
 
     affected_products = []
+    affected_versions = []
     for configuration in cve.get("configurations", []):
-        for node in configuration.get("nodes", []):
+        stack = list(configuration.get("nodes", []))
+        while stack:
+            node = stack.pop()
+            stack.extend(node.get("children", []))
             for match in node.get("cpeMatch", []):
                 criteria = match.get("criteria")
                 if criteria and criteria not in affected_products:
                     affected_products.append(criteria)
+                if criteria:
+                    parts = criteria.split(":")
+                    version = parts[5] if len(parts) > 5 else ""
+                    entry = {"product": criteria, "vulnerable": match.get("vulnerable") is not False}
+                    if version and version not in {"*", "-"}:
+                        entry["version"] = version
+                    for source, target in (
+                        ("versionStartIncluding", "start_including"),
+                        ("versionStartExcluding", "start_excluding"),
+                        ("versionEndIncluding", "end_including"),
+                        ("versionEndExcluding", "end_excluding"),
+                    ):
+                        if isinstance(match.get(source), str) and match[source]:
+                            entry[target] = match[source]
+                    if entry not in affected_versions:
+                        affected_versions.append(entry)
 
     references = []
     for reference in cve.get("references", []):
@@ -117,6 +137,8 @@ def normalize_nvd_item(item, collected_at):
         "severity": severity if severity in {"none", "low", "medium", "high", "critical", "unknown"} else "unknown",
         "cvss": cvss,
         "affected_products": affected_products,
+        "affected_versions": affected_versions,
+        "affected_versions_checked_for_updated_at": cve["lastModified"],
         "references": references,
     }
 

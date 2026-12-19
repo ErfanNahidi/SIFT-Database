@@ -80,14 +80,14 @@ def main():
             continue
         if collected < cutoff:
             continue
-        # Normalize the hash using the same canonical JSON representation as
-        # validate_dataset.py. JavaScript and Python serialize some numeric
-        # values differently (for example 1 vs 1.0), so preserve data while
-        # ensuring the mirrored record passes the repository's integrity check.
-        record["content_hash"] = hashlib.sha256(canonical_json(record.get("data", {}))).hexdigest()
         retained_ids.add(record_id)
         target = data_dir / f"{record_id}.json"
         old = json.loads(target.read_text(encoding="utf-8")) if target.exists() else None
+        if old and old.get("data", {}).get("patch_info") and not record.get("data", {}).get("patch_info"):
+            record.setdefault("data", {})["patch_info"] = old["data"]["patch_info"]
+        # Normalize the hash after preserving the independently enriched OSV
+        # metadata, using the same canonical representation as dataset builds.
+        record["content_hash"] = hashlib.sha256(canonical_json(record.get("data", {}))).hexdigest()
         if old != record:
             target.write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             updated += 1
