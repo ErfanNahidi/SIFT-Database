@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "dataset_version": 5,
-  "generated_at": "2026-12-19T09:46:37Z",
+  "dataset_version": 6,
+  "generated_at": "2026-12-19T12:02:30Z",
   "records": [
     {
       "schema_version": "1.0",
@@ -550,7 +550,7 @@
       ],
       "published_at": "2025-08-27T22:15:32.897",
       "updated_at": "2026-12-19T02:47:47.127",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "c9cce45366f47e0db632428d84dd941b46a84c161d9eb61d03fd12564aba0c9d",
       "data": {
         "title": "CVE-2023-7309",
@@ -1773,7 +1773,7 @@
       ],
       "published_at": "2025-12-02T17:16:04.080",
       "updated_at": "2026-12-19T04:11:22.607",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "e72798207b8562aae32368ad5ef402cf6e417d4d823752591c142bf31e887570",
       "data": {
         "title": "CVE-2025-13828",
@@ -4318,7 +4318,7 @@
       ],
       "published_at": "2026-12-08T17:17:22.657",
       "updated_at": "2026-12-18T21:56:21.933",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "5bb1c184a749a96f2ed3e3479c5b30a126cf53c2074b8b75d53a5687dcac774d",
       "data": {
         "title": "CVE-2026-103934",
@@ -6667,7 +6667,7 @@
       ],
       "published_at": "2026-11-16T21:17:18.907",
       "updated_at": "2026-12-18T21:55:18.980",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "17cc197f0b71d9a7816df1961c647e287f3ae846d83e422983a0ab9fb24eea97",
       "data": {
         "title": "CVE-2026-111760",
@@ -8313,7 +8313,7 @@
       ],
       "published_at": "2026-12-18T15:18:17.610",
       "updated_at": "2026-12-18T19:17:48.007",
-      "collected_at": "2026-12-19T09:34:49Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "311b3a1948935a7ae69fcaed71b60a3773a2c05c0c69b3babc1ffa3c9e2e5c43",
       "data": {
         "title": "CVE-2026-114588",
@@ -9068,7 +9068,7 @@
       ],
       "published_at": "2026-11-30T20:17:45.170",
       "updated_at": "2026-12-18T17:58:01.080",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "8c0577e3841acf3327eb5ef76e442c4e7bcccf33f5db931d20727af83008197f",
       "data": {
         "title": "CVE-2026-116770",
@@ -11052,7 +11052,7 @@
       ],
       "published_at": "2026-12-16T14:19:59.387",
       "updated_at": "2026-12-18T18:18:46.273",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "46b3c207cc1b5b6b25a3aafbc8d8e3b4c2b302c0962d30674c1a3b273aa1d8d0",
       "data": {
         "title": "CVE-2026-120576",
@@ -11221,7 +11221,7 @@
       ],
       "published_at": "2026-12-08T21:18:16.983",
       "updated_at": "2026-12-18T21:56:21.933",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "9ef398734c5bdf57926ae1744c9fbbe5473d5b285663feb5db3429218fcd66f7",
       "data": {
         "title": "CVE-2026-120709",
@@ -11381,7 +11381,7 @@
       ],
       "published_at": "2026-11-17T20:17:36.727",
       "updated_at": "2026-12-18T21:55:18.980",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "e1ac6c5d21bcbde613f8ec5ba05215bcb8f8ec0b1989567990337887cba07469",
       "data": {
         "title": "CVE-2026-121716",
@@ -11406,7 +11406,7 @@
       ],
       "published_at": "2026-11-17T20:17:36.903",
       "updated_at": "2026-12-18T21:55:18.980",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "984aa7849b5802e28c6232c94161b1ac989180d0cdb89813794faafdb6ffdc16",
       "data": {
         "title": "CVE-2026-121717",
@@ -11531,7 +11531,7 @@
       ],
       "published_at": "2026-12-18T09:18:14.313",
       "updated_at": "2026-12-18T18:18:46.430",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "8b9e4465e85d5641719334f2c148d509e948e6df2b53f5a8a3d6390452dacd0a",
       "data": {
         "title": "CVE-2026-122033",
@@ -11556,7 +11556,7 @@
       ],
       "published_at": "2026-12-16T16:18:51.540",
       "updated_at": "2026-12-18T22:56:15.897",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "c4811e0bdd1df4ff7a042d040cda9c669ef018e3b223e8a0f74f7f89d46e27d3",
       "data": {
         "title": "CVE-2026-122034",
@@ -12510,7 +12510,7 @@
       ],
       "published_at": "2026-12-08T18:19:30.097",
       "updated_at": "2026-12-18T19:52:47.250",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "8c124b298e348ba90c1710b6eaa9705aad5034a3c6bd0de4c270453c9cddec0e",
       "data": {
         "title": "CVE-2026-122743",
@@ -12588,7 +12588,7 @@
       ],
       "published_at": "2026-12-08T18:19:30.527",
       "updated_at": "2026-12-18T19:55:26.357",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "448f97265e8ee7178154a82f4b5f15081199ef3419443b65790a6a0684ac084c",
       "data": {
         "title": "CVE-2026-122745",
@@ -14980,7 +14980,7 @@
       ],
       "published_at": "2026-11-06T15:17:17.763",
       "updated_at": "2026-12-18T16:17:55.703",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "66c594ab3be5829ef224963996dedf6d3edcff9085eeeb2aaa4d23a17215bade",
       "data": {
         "title": "CVE-2026-123486",
@@ -16007,7 +16007,7 @@
       ],
       "published_at": "2026-12-09T07:20:22.740",
       "updated_at": "2026-12-18T22:56:15.897",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "c616afb4e78d8adb2c51b499162b8940ae4c34bd0699bdcb769ca3457b7e08b9",
       "data": {
         "title": "CVE-2026-124275",
@@ -16231,7 +16231,7 @@
       ],
       "published_at": "2026-12-14T08:17:39.450",
       "updated_at": "2026-12-18T17:10:54.110",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "243c303d89e4367a88cee82f35c943c6066b0d47e98a2f47c13b5dcda1bf3eb2",
       "data": {
         "title": "CVE-2026-124650",
@@ -16571,7 +16571,7 @@
       ],
       "published_at": "2026-12-01T17:17:23.067",
       "updated_at": "2026-12-18T22:56:15.897",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "8632c03e94e146e20909d5a45e22b53ede2be0439685cd8777933b1a22bebebf",
       "data": {
         "title": "CVE-2026-124953",
@@ -16690,7 +16690,7 @@
       ],
       "published_at": "2026-12-08T18:20:20.750",
       "updated_at": "2026-12-18T15:44:22.723",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "df1e753bb95ea72460272d796525870bcb22d9965b9533b1e97ebf4423113d3e",
       "data": {
         "title": "CVE-2026-125141",
@@ -17000,7 +17000,7 @@
       ],
       "published_at": "2026-12-08T18:20:22.370",
       "updated_at": "2026-12-18T14:20:53.700",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "705e4dbc85aab87a8a4431e20bbf297b7c4835170d76ddacf646ee8b758d4556",
       "data": {
         "title": "CVE-2026-125458",
@@ -17387,7 +17387,7 @@
       ],
       "published_at": "2026-12-08T18:20:26.750",
       "updated_at": "2026-12-18T14:28:03.087",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "ffeef48349b57b76b09b5fcc170fe32069b50e380e386a03cbe071f12d5a2137",
       "data": {
         "title": "CVE-2026-125495",
@@ -18105,7 +18105,7 @@
       ],
       "published_at": "2026-12-07T21:17:44.140",
       "updated_at": "2026-12-18T21:55:18.980",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "960f585b95123ca661be185ec1c3bf6b85b64be458863aa9b57d8e69b1fd0e6d",
       "data": {
         "title": "CVE-2026-126195",
@@ -20878,7 +20878,7 @@
       ],
       "published_at": "2026-12-18T14:18:01.980",
       "updated_at": "2026-12-18T19:17:48.673",
-      "collected_at": "2026-12-19T09:34:49Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "cf9b3c6894e34ffea8b5662a8404c97de773c4174bd164c3438edd737a908a83",
       "data": {
         "title": "CVE-2026-128897",
@@ -20924,7 +20924,7 @@
       ],
       "published_at": "2026-12-18T14:18:02.317",
       "updated_at": "2026-12-18T19:17:49.477",
-      "collected_at": "2026-12-19T09:34:49Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "1964ada6c846bdd912725f3812c21a64cf32afc0613b7c67088cf2c080cf91c3",
       "data": {
         "title": "CVE-2026-128899",
@@ -21419,7 +21419,7 @@
       ],
       "published_at": "2026-12-08T17:17:24.043",
       "updated_at": "2026-12-18T21:56:21.933",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "6faeb884b113f013c9eb450556c6a964ea6bd65568d38cafe5724763a4cfb8ec",
       "data": {
         "title": "CVE-2026-129311",
@@ -21524,7 +21524,7 @@
       ],
       "published_at": "2026-12-07T05:19:01.360",
       "updated_at": "2026-12-18T23:23:48.647",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "c1856cb29be0e481204a04a2e5e22d538ae161e855b84963ba38b2eb2c5f6af0",
       "data": {
         "title": "CVE-2026-129345",
@@ -22543,7 +22543,7 @@
       ],
       "published_at": "2026-11-19T19:17:25.680",
       "updated_at": "2026-12-18T21:56:21.933",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "7f8de54ac07940403f3706e9262d4b10df2e7cbf99587bfc4b09ee6e9fe2baf2",
       "data": {
         "title": "CVE-2026-130158",
@@ -23582,7 +23582,7 @@
       ],
       "published_at": "2026-12-08T18:21:46.837",
       "updated_at": "2026-12-18T21:12:38.050",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "cd8341c0d5160d4f68fc0f012e916de78495bbe4d4f92299430e0adbee15a499",
       "data": {
         "title": "CVE-2026-130241",
@@ -25888,7 +25888,7 @@
       ],
       "published_at": "2026-12-18T15:18:18.023",
       "updated_at": "2026-12-18T22:14:28.933",
-      "collected_at": "2026-12-19T09:34:49Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "2ebe474d0f66e79e505b797eba0d96784fcb2c968c66031aba7d77d23074e0b7",
       "data": {
         "title": "CVE-2026-132058",
@@ -28522,7 +28522,7 @@
       ],
       "published_at": "2026-12-14T20:18:34.073",
       "updated_at": "2026-12-18T17:10:54.110",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "e7bc6c94375dbd60f7e0e36ed93f1ad82d7589b857576cac50a862357fce4ea0",
       "data": {
         "title": "CVE-2026-13403",
@@ -28702,7 +28702,7 @@
       ],
       "published_at": "2026-12-18T01:17:45.967",
       "updated_at": "2026-12-18T18:41:46.040",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "4057ba5276dc53b67164214c5af9c3b8a21c39b38bf06465f0f9564502fb4a38",
       "data": {
         "title": "CVE-2026-134590",
@@ -28726,7 +28726,7 @@
       ],
       "published_at": "2026-12-02T13:17:12.147",
       "updated_at": "2026-12-18T23:22:45.910",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "3976131f0f05a30c6d7e6ed2a0447692dc9c68260b6fd0adc41785ab662a0d33",
       "data": {
         "title": "CVE-2026-134591",
@@ -29327,7 +29327,7 @@
       ],
       "published_at": "2026-11-23T08:17:14.790",
       "updated_at": "2026-12-18T22:32:08.437",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "c1adbd7708a511a2f6880926ea1409cbcb0519adf50e90211937105b2e2f8e9a",
       "data": {
         "title": "CVE-2026-134935",
@@ -29351,7 +29351,7 @@
       ],
       "published_at": "2026-11-23T11:17:00.207",
       "updated_at": "2026-12-18T21:18:06.820",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "91db6eb81625eb45ed75fa8b6b750a587e02eaa4b6d31d2d0ab77ef192af4652",
       "data": {
         "title": "CVE-2026-135055",
@@ -29464,7 +29464,7 @@
       ],
       "published_at": "2026-12-01T17:17:30.130",
       "updated_at": "2026-12-18T22:56:15.897",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "173766d323288293a7c456e4ad87fe805416ef1d25f281e28e5ba275fe3a3fab",
       "data": {
         "title": "CVE-2026-135129",
@@ -30069,7 +30069,7 @@
       ],
       "published_at": "2026-12-04T22:18:12.323",
       "updated_at": "2026-12-18T23:22:45.910",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "e4973c4ba4e275a16edd46a6155dc3e2122f6f16424cca196890e77b14a2b718",
       "data": {
         "title": "CVE-2026-135759",
@@ -32037,7 +32037,7 @@
       ],
       "published_at": "2026-11-30T21:17:24.740",
       "updated_at": "2026-12-18T21:55:18.980",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "c70fe1281555c6f0dfdc66307e1d0146554afa0d54c19072e1fdc9cc4e38b965",
       "data": {
         "title": "CVE-2026-137190",
@@ -32875,7 +32875,7 @@
       ],
       "published_at": "2026-11-27T06:17:09.443",
       "updated_at": "2026-12-18T22:31:43.000",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "c3baaae7d236797d1dce291e1e2f9ac3b42e390572705812e05aaf44e8db1285",
       "data": {
         "title": "CVE-2026-137721",
@@ -32921,7 +32921,7 @@
       ],
       "published_at": "2026-11-27T06:17:09.727",
       "updated_at": "2026-12-18T22:31:43.000",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "08e100284b71ea8c14e7ddf0f7b6ad1b343b0c7d9532a7387ad96e53bac9edae",
       "data": {
         "title": "CVE-2026-137724",
@@ -33365,7 +33365,7 @@
       ],
       "published_at": "2026-12-08T23:18:23.670",
       "updated_at": "2026-12-18T23:22:45.910",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "986b79c66756f8a9fb046126f3a8f77f594ba4c94e0b0611464a4293d136d104",
       "data": {
         "title": "CVE-2026-138263",
@@ -33619,7 +33619,7 @@
       ],
       "published_at": "2026-11-29T05:18:12.593",
       "updated_at": "2026-12-18T22:32:08.437",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "c139c05c68992a01fc40a35a3fd85176e47283a8350e2ea34d6c03589f6ec4fd",
       "data": {
         "title": "CVE-2026-138341",
@@ -33811,7 +33811,7 @@
       ],
       "published_at": "2026-11-30T00:18:00.600",
       "updated_at": "2026-12-18T22:31:43.000",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "d82db8c8ad5f7e09a9d81d25cf1ec9358a3c9449887caaef37524c49950ccf72",
       "data": {
         "title": "CVE-2026-138546",
@@ -36074,7 +36074,7 @@
       ],
       "published_at": "2026-12-17T15:23:21.120",
       "updated_at": "2026-12-18T17:22:15.470",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "413b32fa19ea819505655c93136b9e294833cc1142363ec7b1bed94b55b2de73",
       "data": {
         "title": "CVE-2026-141232",
@@ -36099,7 +36099,7 @@
       ],
       "published_at": "2026-12-17T15:23:21.360",
       "updated_at": "2026-12-18T17:22:15.470",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "c3e2d6e036c2975d988d4d57439ce2ed8222c3e33498f660fff7f58e1436fd12",
       "data": {
         "title": "CVE-2026-141233",
@@ -36348,7 +36348,7 @@
       ],
       "published_at": "2026-12-10T11:17:55.000",
       "updated_at": "2026-12-18T23:23:48.647",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "31e1369c6adc98e556fe9007fdb6d46a9e83cc9356adb2f5a512515475185f94",
       "data": {
         "title": "CVE-2026-141264",
@@ -36923,7 +36923,7 @@
       ],
       "published_at": "2026-12-02T19:18:01.403",
       "updated_at": "2026-12-18T21:56:21.933",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "1b5c66d9a74e9ef6542523744fd5c0d00997235bb6420b726e141f7ff4df7660",
       "data": {
         "title": "CVE-2026-141546",
@@ -36949,7 +36949,7 @@
       ],
       "published_at": "2026-12-02T19:18:01.557",
       "updated_at": "2026-12-18T21:55:18.980",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "2a1d945a9890303028333def1c7f9242bad6b2c1f75d2c74ba0f7845737a886d",
       "data": {
         "title": "CVE-2026-141547",
@@ -39796,7 +39796,7 @@
       ],
       "published_at": "2026-12-03T18:17:27.380",
       "updated_at": "2026-12-18T21:55:18.980",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "8e7ff541eda0761eca7d5d45c326be2342eaa28a558c3bec43f1cd2cd068bb92",
       "data": {
         "title": "CVE-2026-144324",
@@ -40388,7 +40388,7 @@
       ],
       "published_at": "2026-12-04T00:19:14.180",
       "updated_at": "2026-12-18T21:12:02.397",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "9550144e65e77a652e1f8dfc38ff14ebd064752c14cbacf521a429b8c7dc8651",
       "data": {
         "title": "CVE-2026-144459",
@@ -43137,7 +43137,7 @@
       ],
       "published_at": "2026-12-16T21:21:33.870",
       "updated_at": "2026-12-18T22:57:24.813",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "32df70a89298281a29f0261a63b2a8c007ee3cbef5d815d6a84d4a55455f42f1",
       "data": {
         "title": "CVE-2026-145525",
@@ -44405,7 +44405,7 @@
       ],
       "published_at": "2026-12-16T21:21:36.093",
       "updated_at": "2026-12-18T22:57:24.813",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "b8ee6909bdae833dee80671f662b0093332e7818da5ae066a72abab73dec7564",
       "data": {
         "title": "CVE-2026-146475",
@@ -44624,7 +44624,7 @@
       ],
       "published_at": "2026-12-18T19:17:52.633",
       "updated_at": "2026-12-18T21:18:09.417",
-      "collected_at": "2026-12-19T09:34:49Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "fa89797aad8ecb3af349c723b43305f332b3437da81eebd429997805c0aa8706",
       "data": {
         "title": "CVE-2026-146652",
@@ -45144,7 +45144,7 @@
       ],
       "published_at": "2026-12-16T21:21:37.933",
       "updated_at": "2026-12-18T22:57:24.813",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "983cca536e3f269d541676cda14d7ed83556916a17d8b3b857e35b90c9927a1b",
       "data": {
         "title": "CVE-2026-146793",
@@ -45643,7 +45643,7 @@
       ],
       "published_at": "2026-12-10T23:17:28.823",
       "updated_at": "2026-12-18T23:22:45.910",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "51287b7282003546d0a9e7463483caeb148aea7459deb2c92049f96ac6f8c874",
       "data": {
         "title": "CVE-2026-146831",
@@ -45693,7 +45693,7 @@
       ],
       "published_at": "2026-12-08T22:19:36.537",
       "updated_at": "2026-12-18T23:22:45.910",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "e51d0654598588ebf02baca53ecfe642b033d49a4732d7a7198c23ce9c936a96",
       "data": {
         "title": "CVE-2026-146837",
@@ -45861,7 +45861,7 @@
       ],
       "published_at": "2026-12-18T16:18:01.110",
       "updated_at": "2026-12-18T22:32:08.437",
-      "collected_at": "2026-12-19T09:34:49Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "bca7bca2c626dd5781fb51ab4c9008f49d4dccf0f792d1551156904515e3eb98",
       "data": {
         "title": "CVE-2026-146888",
@@ -45885,7 +45885,7 @@
       ],
       "published_at": "2026-12-16T14:20:01.427",
       "updated_at": "2026-12-18T23:22:45.910",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "93019cdb65d9e274ee4c3aba837f5834609a5f84884c5cd2ff7ee23454bbbc02",
       "data": {
         "title": "CVE-2026-146897",
@@ -45962,7 +45962,7 @@
       ],
       "published_at": "2026-12-15T16:18:19.553",
       "updated_at": "2026-12-18T17:10:54.110",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "fb00745748e8250aa914e809eabdadfbabb8eb0c734f7be6e088d3febdaf0fbf",
       "data": {
         "title": "CVE-2026-146958",
@@ -46491,7 +46491,7 @@
       ],
       "published_at": "2026-12-15T06:20:28.740",
       "updated_at": "2026-12-18T23:22:45.910",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "aff592832a0224d6e4aba5e74096565f220c9e1dad66254bb2f003b291ed56ba",
       "data": {
         "title": "CVE-2026-147458",
@@ -47818,7 +47818,7 @@
       ],
       "published_at": "2026-12-15T06:20:29.457",
       "updated_at": "2026-12-18T23:23:48.647",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "be241a2f4afd759fa5437721fed5a2edd8106b517873894dcba7096f129e4aeb",
       "data": {
         "title": "CVE-2026-149191",
@@ -47924,7 +47924,7 @@
       ],
       "published_at": "2026-12-16T04:17:48.267",
       "updated_at": "2026-12-18T23:22:45.910",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "37eaedb275dae7078eff756d226cc795060aa9c012120421c2adb7de8f09724d",
       "data": {
         "title": "CVE-2026-149224",
@@ -48407,7 +48407,7 @@
       ],
       "published_at": "2026-12-16T22:22:13.203",
       "updated_at": "2026-12-18T22:57:24.813",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "544a841fd642303a7df3b53a0301b0759a95d4ed664232e1023e53ab4d0bbb8f",
       "data": {
         "title": "CVE-2026-149325",
@@ -49072,7 +49072,7 @@
       ],
       "published_at": "2026-12-15T10:19:57.950",
       "updated_at": "2026-12-18T23:23:48.647",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "be5b9bbc8f5189a87da6baba94bd4ca2a8ee92aedbe9ae34f6b3c302024b84a4",
       "data": {
         "title": "CVE-2026-149353",
@@ -61275,7 +61275,7 @@
       ],
       "published_at": "2026-12-17T17:20:30.420",
       "updated_at": "2026-12-18T17:18:07.293",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "3e98744aa905db671b275877841e85a0b4fa632df324164f7a2d5614c8704252",
       "data": {
         "title": "CVE-2026-151627",
@@ -62771,7 +62771,7 @@
       ],
       "published_at": "2026-12-14T19:18:35.503",
       "updated_at": "2026-12-18T18:13:51.990",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "f5c2aa3ef7fed51aeff129f5fcaeaec4281ee580da9b5d3c191d7d6428a99385",
       "data": {
         "title": "CVE-2026-151781",
@@ -67194,7 +67194,7 @@
       ],
       "published_at": "2026-12-18T17:18:11.493",
       "updated_at": "2026-12-18T18:19:09.340",
-      "collected_at": "2026-12-19T09:34:49Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "ccddac70c833a8c8252e8cc16374f2a68fa3c9df1c2197ff39f6d3aa949c7326",
       "data": {
         "title": "CVE-2026-152693",
@@ -68631,7 +68631,7 @@
       ],
       "published_at": "2026-12-15T20:21:23.870",
       "updated_at": "2026-12-18T17:18:12.903",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "8c1e39786e3731a202b326f5ade6cfc057f964a3e246d6e055f322ea391e4264",
       "data": {
         "title": "CVE-2026-152865",
@@ -69242,7 +69242,7 @@
       ],
       "published_at": "2026-12-15T22:20:11.640",
       "updated_at": "2026-12-18T18:19:10.847",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "f13c8e67677ba03dd683171e6daebe2aee386a3f5d6bb9a02593149c25eb604e",
       "data": {
         "title": "CVE-2026-152961",
@@ -69575,7 +69575,7 @@
       ],
       "published_at": "2026-12-18T15:18:29.263",
       "updated_at": "2026-12-18T19:17:59.153",
-      "collected_at": "2026-12-19T09:34:49Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "f9b780d1194b0dce31f0356b9391c524753503f25e24db0608a70bd2e01f6e4b",
       "data": {
         "title": "CVE-2026-153030",
@@ -73185,7 +73185,7 @@
       ],
       "published_at": "2026-12-16T17:17:58.720",
       "updated_at": "2026-12-18T15:18:31.003",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "d5adebb70b5dc9f232d46df600db270211619518f9c0a0783f5376d65810c815",
       "data": {
         "title": "CVE-2026-154224",
@@ -73332,7 +73332,7 @@
       ],
       "published_at": "2026-12-18T21:18:12.913",
       "updated_at": "2026-12-18T21:18:12.913",
-      "collected_at": "2026-12-19T09:34:49Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "43c1855eadecc25c5a09a65341d10ceee98655492b1702b3994ff69c2d59008b",
       "data": {
         "title": "CVE-2026-154235",
@@ -73600,7 +73600,7 @@
       ],
       "published_at": "2026-12-18T16:18:14.447",
       "updated_at": "2026-12-18T16:18:14.580",
-      "collected_at": "2026-12-19T09:34:49Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "9e61c55683275a97917a50698f8171a0d3917975e38789b5d5e6815aac4bfa0a",
       "data": {
         "title": "CVE-2026-154258",
@@ -76571,7 +76571,7 @@
       ],
       "published_at": "2026-12-17T15:26:06.133",
       "updated_at": "2026-12-18T22:31:43.000",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "c4e979e75542749f98ab3cbe041c71a0d20a2fb0cb5be7002378fe7c7ad0bdf0",
       "data": {
         "title": "CVE-2026-154844",
@@ -76622,7 +76622,7 @@
       ],
       "published_at": "2026-12-17T15:26:06.433",
       "updated_at": "2026-12-18T22:31:43.000",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "caab6a0966ea9442f69cd8dbe098a7d7972c45108a7451aa27ea55f7ebce57b0",
       "data": {
         "title": "CVE-2026-154847",
@@ -78350,7 +78350,7 @@
       ],
       "published_at": "2026-12-18T15:18:32.517",
       "updated_at": "2026-12-18T22:32:08.437",
-      "collected_at": "2026-12-19T09:34:49Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "db6c8cc6e0846940328fc7bbe42378a691793d92c313ab2462b122bc9236e54c",
       "data": {
         "title": "CVE-2026-155120",
@@ -78373,7 +78373,7 @@
       ],
       "published_at": "2026-12-18T15:18:32.687",
       "updated_at": "2026-12-18T22:32:08.437",
-      "collected_at": "2026-12-19T09:34:49Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "cb14146977f4b7b33ab5ecf7267feac154b8620ca8a23ac427e22bb19c75a94e",
       "data": {
         "title": "CVE-2026-155121",
@@ -81334,7 +81334,7 @@
       ],
       "published_at": "2026-12-17T23:21:11.907",
       "updated_at": "2026-12-18T17:18:20.870",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "3f3ddfbfe8a021f5e7cddf529d45ecb611a6eee605538d7e618a436e2d90f05e",
       "data": {
         "title": "CVE-2026-155358",
@@ -81416,7 +81416,7 @@
       ],
       "published_at": "2026-12-17T23:21:12.503",
       "updated_at": "2026-12-18T16:24:37.097",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "499d62ec5eaa220a7fc0dfcb3a354b4b1903999b7a703cc5ca66edb5140f9274",
       "data": {
         "title": "CVE-2026-155361",
@@ -81667,7 +81667,7 @@
       ],
       "published_at": "2026-12-17T23:21:14.290",
       "updated_at": "2026-12-18T17:18:21.487",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "0140ed9234617a24d0374962d215f418aa721e76a5c91b435bc031fe7babc150",
       "data": {
         "title": "CVE-2026-155370",
@@ -82645,7 +82645,7 @@
       ],
       "published_at": "2026-12-18T14:18:11.200",
       "updated_at": "2026-12-18T14:18:11.400",
-      "collected_at": "2026-12-19T09:34:49Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "0a87a752219f41b00eb4cfd442d7dc942a0d55be14a94cfffd6cdd99a0fa812f",
       "data": {
         "title": "CVE-2026-155637",
@@ -83653,7 +83653,7 @@
       ],
       "published_at": "2026-12-18T13:18:08.397",
       "updated_at": "2026-12-18T16:18:23.307",
-      "collected_at": "2026-12-19T09:34:49Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "87307b34b8616ac96c3ddb30701af8dd7c0480837ff05f8d09ba92abe37d90ff",
       "data": {
         "title": "CVE-2026-155674",
@@ -83680,7 +83680,7 @@
       ],
       "published_at": "2026-12-18T13:18:08.603",
       "updated_at": "2026-12-18T13:18:08.763",
-      "collected_at": "2026-12-19T09:34:49Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "aff7a03598fd7c778ff549cfe5cbb33931f1e000b78ca9710b57bedcb02d0a4c",
       "data": {
         "title": "CVE-2026-155675",
@@ -83922,7 +83922,7 @@
       ],
       "published_at": "2026-12-18T21:18:20.303",
       "updated_at": "2026-12-18T21:18:20.303",
-      "collected_at": "2026-12-19T09:34:49Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "001ab85b979e2c58c3c46c6807865605322742e3f2f6e8487caadb913a4eba91",
       "data": {
         "title": "CVE-2026-155688",
@@ -86029,7 +86029,7 @@
       ],
       "published_at": "2026-12-11T03:20:27.060",
       "updated_at": "2026-12-18T22:59:56.377",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "fb5c7558fc9c00c83bc64d8c130f39a5c80451e421f5a782f6e8afdba4df8953",
       "data": {
         "title": "CVE-2026-18913",
@@ -86508,7 +86508,7 @@
       ],
       "published_at": "2026-12-10T13:17:56.397",
       "updated_at": "2026-12-18T23:23:48.647",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "7cd89b4701c90d512ec2daf06d52aa917b242979e531ffe6d94448aaf34c1d16",
       "data": {
         "title": "CVE-2026-25666",
@@ -87594,7 +87594,7 @@
       ],
       "published_at": "2026-11-16T20:19:06.807",
       "updated_at": "2026-12-18T21:37:56.610",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "2696998bb9d87ff33d5d5b8f88349b6b7ab39cdbf0c2d49ed144d5be7dd12dba",
       "data": {
         "title": "CVE-2026-53998",
@@ -88586,7 +88586,7 @@
       ],
       "published_at": "2026-12-03T08:17:40.410",
       "updated_at": "2026-12-18T22:19:14.143",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "445c4494fb25468c4eb0f817d2c0fb6d948ac5373099c413142338a025bddb0a",
       "data": {
         "title": "CVE-2026-60049",
@@ -88960,7 +88960,7 @@
       ],
       "published_at": "2026-12-04T17:19:58.063",
       "updated_at": "2026-12-18T21:37:56.610",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "6673f244537432b3533f296c83bf00d0b8e103b35113f81957d4d34d49058d23",
       "data": {
         "title": "CVE-2026-61830",
@@ -89038,7 +89038,7 @@
       ],
       "published_at": "2026-11-26T13:16:45.780",
       "updated_at": "2026-12-18T23:22:45.910",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "e6b2ab7c64608b1991718240fa3e69db7dac08297d60330532b746395e7f26a3",
       "data": {
         "title": "CVE-2026-62272",
@@ -89091,7 +89091,7 @@
       ],
       "published_at": "2026-11-18T20:19:10.320",
       "updated_at": "2026-12-18T21:39:00.563",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "5ee4525a0bfcacc21344516db5d707024b46fd12ba231c1ab4390c5d618b600c",
       "data": {
         "title": "CVE-2026-62340",
@@ -89708,7 +89708,7 @@
       ],
       "published_at": "2026-12-02T15:17:28.080",
       "updated_at": "2026-12-18T21:39:00.563",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "ee1cc145ef5d80b096a06f3c062da8e9f3867bd641725bfc570ebd4ccc4db559",
       "data": {
         "title": "CVE-2026-63389",
@@ -89815,7 +89815,7 @@
       ],
       "published_at": "2026-11-18T22:17:22.987",
       "updated_at": "2026-12-18T21:39:00.563",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "abc29e0d5fe599ff0b5671cf0fea01c2c6edcfac6d19d3e984e9650cbc4bd6ff",
       "data": {
         "title": "CVE-2026-63415",
@@ -90122,7 +90122,7 @@
       ],
       "published_at": "2026-12-07T18:18:04.077",
       "updated_at": "2026-12-18T21:37:56.610",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "a01eb7b2eaf0e50b1b8e309f18d0f83725f0606d4d1a812a966c219f7ffb584e",
       "data": {
         "title": "CVE-2026-64673",
@@ -91126,7 +91126,7 @@
       ],
       "published_at": "2026-12-10T05:20:10.690",
       "updated_at": "2026-12-18T17:10:54.110",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "3fd647c69e90e2044550c8e2ca3cf0357b986cb96653e369999ff2e47c2b656b",
       "data": {
         "title": "CVE-2026-6894",
@@ -91690,7 +91690,7 @@
       ],
       "published_at": "2026-11-18T19:18:07.890",
       "updated_at": "2026-12-18T21:39:00.563",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "66ad0fef8b45af52051d74c866ab11b60bfbc9ffd299cdd332dfd9be20119e00",
       "data": {
         "title": "CVE-2026-71499",
@@ -92172,7 +92172,7 @@
       ],
       "published_at": "2026-11-18T22:17:23.990",
       "updated_at": "2026-12-18T21:39:00.563",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "e7f124c7e7d8ec9a2e03ab23fa7757ffbf11f762c83e2e3d479e2aaa98870f4e",
       "data": {
         "title": "CVE-2026-73971",
@@ -92422,7 +92422,7 @@
       ],
       "published_at": "2026-11-18T19:18:08.200",
       "updated_at": "2026-12-18T21:39:00.563",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "0a9ff1efba244037f5c58ed866e87f73050b80553f76c7b0c25bbfdda203a6e9",
       "data": {
         "title": "CVE-2026-75521",
@@ -93122,7 +93122,7 @@
       ],
       "published_at": "2026-12-04T00:19:18.770",
       "updated_at": "2026-12-18T21:37:56.610",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "82133abd050c75abd618d8c9b47295acab746c5f9ecf5f2417379e19a1eb9ee9",
       "data": {
         "title": "CVE-2026-77302",
@@ -93382,7 +93382,7 @@
       ],
       "published_at": "2026-11-20T17:18:27.080",
       "updated_at": "2026-12-18T21:39:00.563",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "ebc6d1e2452318da2b856c68d1a8fca267401ab235544425bcbd5df194f8323f",
       "data": {
         "title": "CVE-2026-77331",
@@ -93533,7 +93533,7 @@
       ],
       "published_at": "2026-11-20T18:18:56.127",
       "updated_at": "2026-12-18T21:39:00.563",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "a69962ec4a705e6f5570d299715016f85722c427539abaaf2ad1470acef53e55",
       "data": {
         "title": "CVE-2026-77349",
@@ -93791,7 +93791,7 @@
       ],
       "published_at": "2026-11-20T18:18:56.430",
       "updated_at": "2026-12-18T21:39:00.563",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "3aa6f6a695ab61db3e549bd8108f0464544ebbcbfc4e42a515aa0ca01a16acd1",
       "data": {
         "title": "CVE-2026-77389",
@@ -94452,7 +94452,7 @@
       ],
       "published_at": "2026-12-08T19:19:06.760",
       "updated_at": "2026-12-18T21:29:04.783",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "e9efb23da1905ea86c777e4929942b356cb29cd97fc9b26556ba04d1e52d82d7",
       "data": {
         "title": "CVE-2026-77594",
@@ -95594,7 +95594,7 @@
       ],
       "published_at": "2026-12-09T20:29:30.677",
       "updated_at": "2026-12-18T21:29:04.783",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "2e59bb4837a7c4fbdedb602cc11af3916d054a9abfe9d11e3ac9dcbf27d66530",
       "data": {
         "title": "CVE-2026-81510",
@@ -96225,7 +96225,7 @@
       ],
       "published_at": "2026-12-11T04:17:46.920",
       "updated_at": "2026-12-18T22:59:56.377",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "a14c9e4c23aac82f425f2e469c432a74214ea3a3a7c0731aea8bdcce13f2a415",
       "data": {
         "title": "CVE-2026-84102",
@@ -97447,7 +97447,7 @@
       ],
       "published_at": "2026-12-08T17:17:42.923",
       "updated_at": "2026-12-18T21:29:04.783",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "a4864bb826fb19a8e21358c5250330137e02277fc0edd8a1e04d1eb0d8cb93c2",
       "data": {
         "title": "CVE-2026-85282",
@@ -97473,7 +97473,7 @@
       ],
       "published_at": "2026-12-08T17:17:43.103",
       "updated_at": "2026-12-18T21:29:04.783",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "a7618fc710ec94e730ad5028d1ce0aef9b1179760eb16b53cf4f399becc54ec8",
       "data": {
         "title": "CVE-2026-85283",
@@ -97916,7 +97916,7 @@
       ],
       "published_at": "2026-12-10T19:22:01.480",
       "updated_at": "2026-12-18T21:29:04.783",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "1e0013757ca3a1eda1e68969b02f4d4d17dac4c25d2804da5e4f1c95ae8d0764",
       "data": {
         "title": "CVE-2026-85996",
@@ -98961,7 +98961,7 @@
       ],
       "published_at": "2026-12-10T19:22:04.157",
       "updated_at": "2026-12-18T21:29:04.783",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "e00bbb70149ba5bfd49a59cb8b9ae8047be7db4369873b8250ed4e7375b2ba85",
       "data": {
         "title": "CVE-2026-87002",
@@ -101202,7 +101202,7 @@
       ],
       "published_at": "2026-12-17T22:18:16.020",
       "updated_at": "2026-12-18T21:27:13.310",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "c289f1b76ba8e6af359bc619af8037461476105710df7f67a23e55ecc6a53639",
       "data": {
         "title": "CVE-2026-93417",
@@ -101225,7 +101225,7 @@
       ],
       "published_at": "2026-11-30T09:17:24.050",
       "updated_at": "2026-12-18T17:20:46.730",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "ef993013cc11be4868a31de731557eabcc035557a83fa1312d1eb3c21613c58b",
       "data": {
         "title": "CVE-2026-93583",
@@ -101248,7 +101248,7 @@
       ],
       "published_at": "2026-11-23T22:24:54.840",
       "updated_at": "2026-12-18T23:22:45.910",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "f34973fed9055e11f0d9d1d1efe90a834a9ad46f2649d5295578c631cce423da",
       "data": {
         "title": "CVE-2026-93700",
@@ -102195,7 +102195,7 @@
       ],
       "published_at": "2026-12-09T22:18:00.020",
       "updated_at": "2026-12-18T21:27:13.310",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "60cff813302665b55e2ed7d83799473ba546af0da0c9dbdba09e32d62dff1497",
       "data": {
         "title": "CVE-2026-95855",
@@ -102270,7 +102270,7 @@
       ],
       "published_at": "2026-12-09T23:17:24.990",
       "updated_at": "2026-12-18T21:27:13.310",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "8f887788a061dc8de95149123965d751cd4b9ef32ff05db73a6f1e1333cb2e75",
       "data": {
         "title": "CVE-2026-95858",
@@ -102295,7 +102295,7 @@
       ],
       "published_at": "2026-12-08T18:24:30.573",
       "updated_at": "2026-12-18T21:53:44.760",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "b2beebf5ca78777d171b07aaee0c27faaacb0d92360c15ad5dd33d9ccb196970",
       "data": {
         "title": "CVE-2026-96170",
@@ -102737,7 +102737,7 @@
       ],
       "published_at": "2026-12-11T22:18:25.397",
       "updated_at": "2026-12-18T21:29:04.783",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "b9c2aa3010e3bcecaa3712d4e6682ddca5450d0e703f6f4c5b170a276f8dcf9d",
       "data": {
         "title": "CVE-2026-97384",
@@ -102762,7 +102762,7 @@
       ],
       "published_at": "2026-12-11T22:18:25.530",
       "updated_at": "2026-12-18T21:29:04.783",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "196dd6dd5a21402ce8846e5dc5ad4a12387134490815c7973099c8b05758064d",
       "data": {
         "title": "CVE-2026-97385",
@@ -102812,7 +102812,7 @@
       ],
       "published_at": "2026-12-07T18:18:06.230",
       "updated_at": "2026-12-18T21:29:04.783",
-      "collected_at": "2026-12-19T09:34:43Z",
+      "collected_at": "2026-12-19T10:00:58.094Z",
       "content_hash": "3aa4c7f5a12f47bfe7ffd3f611ee659f161b98030de930168ea2e0dfa5a49458",
       "data": {
         "title": "CVE-2026-97388",
