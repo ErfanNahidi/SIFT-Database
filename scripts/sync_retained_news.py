@@ -27,7 +27,7 @@ def fetch_worker_records(api_url):
     records = []
     cursor = None
     while True:
-        params = {"limit": "1"}
+        params = {"limit": "100"}
         if cursor:
             params["cursor"] = cursor
         path = f"/v1/records?{urllib.parse.urlencode(params)}"
