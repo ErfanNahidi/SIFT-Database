@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "dataset_version": 10,
-  "generated_at": "2026-12-19T20:40:51Z",
+  "dataset_version": 11,
+  "generated_at": "2026-12-20T08:28:31Z",
   "records": [
     {
       "schema_version": "1.0",
@@ -178413,8 +178413,8 @@
       ],
       "published_at": "2026-08-25T23:17:59.860",
       "updated_at": "2026-12-19T08:38:20.600",
-      "collected_at": "2026-12-19T16:00:58.096Z",
-      "content_hash": "c53ae4823a954eca609d72371a5389b6eae46a50b4c8d881a701795333197d0c",
+      "collected_at": "2026-12-20T08:27:32.093Z",
+      "content_hash": "f7d8d546ad1a6bf456414ffbc76a6cef1fb4408298748f8325c347be0a95addf",
       "data": {
         "title": "CVE-2026-80138",
         "description": "ClipBucket V5's web installer fails to properly validate or escape the php_cli_filepath parameter before passing it to shell execution. Unauthenticated attackers can submit a crafted POST request to the installer with a malicious php_cli_filepath value to execute arbitrary commands as the web server user.",
@@ -178422,6 +178422,12 @@
         "severity": "critical",
         "cvss": 9.2,
         "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-78"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:20.600",
         "references": [
           "https://github.com/MacWarrior/clipbucket-v5",
           "https://github.com/MacWarrior/clipbucket-v5/blob/5.5.3-%23153/upload/cb_install/functions_install.php",
@@ -178429,8 +178435,6 @@
           "https://github.com/MacWarrior/clipbucket-v5/commit/36e7c6cfd81f62a091d2aeef96a8fc2fc2d85dc4",
           "https://www.vulncheck.com/advisories/clipbucket-v5-5.5.1-through-5.5.3-153-os-command-injection-via-installer-php-cli-filepath-parameter"
         ],
-        "affected_versions": [],
-        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:20.600",
         "patch_info": {
           "status": "fix_commit_available",
           "source": "OSV",
@@ -178478,8 +178482,8 @@
       ],
       "published_at": "2026-08-25T22:17:07.250",
       "updated_at": "2026-12-19T08:38:24.403",
-      "collected_at": "2026-12-19T16:00:58.096Z",
-      "content_hash": "4680c18090ffed329d5274c2a0bbdfe80302424d60377465517b0a02ffd69370",
+      "collected_at": "2026-12-20T08:27:32.093Z",
+      "content_hash": "1004265caa8929e5a94f8b69a8f610cc28461b857257dfc5ade3e412507e0f5e",
       "data": {
         "title": "CVE-2026-80184",
         "description": "In OpenStack Keystone before 29.0.3, tokens obtained via delegated authentication mechanisms (OAuth1 access tokens, application credentials, trusts) could be submitted to the token-method authentication path for reauthentication to escape their intended project scope. When an application credential token was presented with no explicit scope, Keystone would issue a new token scoped to the credential owner's default project rather than the project for which the credential was issued, bypassing the intended project boundary. All Keystone deployments that permit delegated authentication through OAuth1 access tokens, application credentials, or trusts are affected.",
@@ -178487,14 +178491,18 @@
         "severity": "high",
         "cvss": 7.6,
         "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-863"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:24.403",
         "references": [
           "https://launchpad.net/bugs/2158538",
           "https://security.openstack.org/ossa/OSSA-2026-037.html",
           "https://www.openwall.com/lists/oss-security/2026/08/25/5",
           "https://bugs.launchpad.net/keystone/+bug/2158538"
         ],
-        "affected_versions": [],
-        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:24.403",
         "patch_info": {
           "status": "fix_commit_available",
           "source": "OSV",
@@ -178542,8 +178550,8 @@
       ],
       "published_at": "2026-08-26T05:18:26.937",
       "updated_at": "2026-12-19T08:38:25.540",
-      "collected_at": "2026-12-19T16:00:58.096Z",
-      "content_hash": "0f5617e1bae17b6bff723e520abc270bf4f15d6bffdc219c3d72b4611b4f4015",
+      "collected_at": "2026-12-20T08:27:32.093Z",
+      "content_hash": "bbeaaf9c8862e8a9cedf91b115f92773e95ce8c5f2b9d752e8d4cd0a2bcaeecd",
       "data": {
         "title": "CVE-2026-80195",
         "description": "Kimai before 2.63.0 contains a business logic / improper authorization vulnerability in the team update API endpoint (PATCH /api/teams/{id}), which removes all existing team members before validating the submitted replacement member list. An authenticated teamlead (or other user) with permission to edit a team can submit a malformed members payload; although Kimai returns a validation error, the existing membership rows have already been deleted. This bypasses the dedicated member-removal endpoint's protection against removing teamleaders and can leave a team with no members or teamleaders, disrupting team-based access control.",
@@ -178551,12 +178559,16 @@
         "severity": "high",
         "cvss": 8.7,
         "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-841"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:25.540",
         "references": [
           "https://github.com/kimai/kimai/security/advisories/GHSA-6rxf-4hh9-pp46",
           "https://www.vulncheck.com/advisories/kimai-before-2.63.0-team-membership-removal-via-api"
         ],
-        "affected_versions": [],
-        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:25.540",
         "patch_info": {
           "status": "fix_commit_available",
           "source": "OSV",
@@ -178604,8 +178616,8 @@
       ],
       "published_at": "2026-08-26T11:16:39.647",
       "updated_at": "2026-12-19T08:38:26.433",
-      "collected_at": "2026-12-19T16:00:58.096Z",
-      "content_hash": "495b19c89df022cb0532c80b581aa29b0db56b5d3526335affbda40d91e26e36",
+      "collected_at": "2026-12-20T08:27:32.093Z",
+      "content_hash": "9c5bb22478187471145e765ef16d45ba3eeb9ee3cde674262d0bdb8f006e5187",
       "data": {
         "title": "CVE-2026-80203",
         "description": "The getgrav/grav-plugin-api plugin before 1.0.18 does not enforce API-key scope in the requireNotSuperTarget() function in UsersController.php across seven sensitive user-management endpoints. The check uses isSuperAdmin() on the acting account rather than verifying whether the specific API key carries super authority (via isSuperWithinScope()). As a result, an API key scoped below full super authority but belonging to a super-admin account can act against other super-admin accounts—disabling their 2FA, deleting their avatar, minting new API keys under their identity, or deleting their existing API keys.",
@@ -178613,12 +178625,16 @@
         "severity": "critical",
         "cvss": 9.3,
         "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-863"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:26.433",
         "references": [
           "https://github.com/getgrav/grav/security/advisories/GHSA-94q7-vrqr-cx5v",
           "https://www.vulncheck.com/advisories/grav-before-1.0.18-authentication-bypass-via-scoped-api-key"
         ],
-        "affected_versions": [],
-        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:26.433",
         "patch_info": {
           "status": "unknown",
           "source": "OSV",
@@ -178639,8 +178655,8 @@
       ],
       "published_at": "2026-08-26T11:16:39.797",
       "updated_at": "2026-12-19T08:38:26.613",
-      "collected_at": "2026-12-19T16:00:58.096Z",
-      "content_hash": "4d18b6196ea7587a283ad2af6d084b26abb3e56568780fef94da58408e171c68",
+      "collected_at": "2026-12-20T08:27:32.093Z",
+      "content_hash": "3766eee350bab023e1b8f150febe804451ea68067110c0356e047ae30068dc08",
       "data": {
         "title": "CVE-2026-80204",
         "description": "The Grav API plugin (getgrav/grav-plugin-api) before 1.0.18 does not apply the API-key scope cap in the injectSecurityTab() function of BlueprintController when deciding whether a page's security/permissions blueprint section is editable. Because the function performs raw isSuperAdmin()/hasPermission() checks without a request parameter, it cannot enforce scopeAllows(). A caller holding a scoped API key may therefore see (and potentially edit) page permission fields beyond the scope granted to the key. The end-to-end write-time impact was not fully confirmed by the reporter.",
@@ -178648,12 +178664,16 @@
         "severity": "critical",
         "cvss": 9.3,
         "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-863"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:26.613",
         "references": [
           "https://github.com/getgrav/grav/security/advisories/GHSA-mcx6-4rvg-7r8v",
           "https://www.vulncheck.com/advisories/grav-before-1.0.18-authentication-bypass-via-scoped-api-key-2"
         ],
-        "affected_versions": [],
-        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:26.613",
         "patch_info": {
           "status": "unknown",
           "source": "OSV",
@@ -178674,8 +178694,8 @@
       ],
       "published_at": "2026-08-26T11:16:39.950",
       "updated_at": "2026-12-19T08:38:26.873",
-      "collected_at": "2026-12-19T16:00:58.096Z",
-      "content_hash": "1a744da41c0e89552754305afec8ee30a4b394887768258e812c10960d6cda7b",
+      "collected_at": "2026-12-20T08:27:32.093Z",
+      "content_hash": "dafb4d0ae5579e829717cc8c21129c4fe25bdc5aea9857bb60283f7557814456",
       "data": {
         "title": "CVE-2026-80205",
         "description": "NLTK versions before 3.10.0 contain a regular expression denial of service vulnerability in Text.findall() and TokenSearcher.findall() methods that accept user-supplied regular expressions without validation or timeout. Attackers can supply crafted regex patterns that cause catastrophic backtracking, resulting in indefinite CPU saturation and denial of service to all users of the Python process.",
@@ -178685,10 +178705,21 @@
         "affected_products": [
           "cpe:2.3:a:nltk:nltk:*:*:*:*:*:*:*:*"
         ],
-        "references": [
-          "https://github.com/nltk/nltk/security/advisories/GHSA-rrv8-h7p8-rx55",
-          "https://www.vulncheck.com/advisories/nltk-before-3.10.0-redos-via-text-findall-unvalidated-regex",
-          "http://www.openwall.com/lists/oss-security/2026/09/01/3"
+        "affected_product_details": [
+          {
+            "cpe": "cpe:2.3:a:nltk:nltk:*:*:*:*:*:*:*:*",
+            "vendor": "nltk",
+            "product": "nltk",
+            "version_start": null,
+            "version_end": "3.10.0",
+            "version_constraints": {
+              "end_excluding": "3.10.0"
+            },
+            "affected_status": "affected"
+          }
+        ],
+        "weaknesses": [
+          "CWE-1333"
         ],
         "affected_versions": [
           {
@@ -178698,6 +178729,11 @@
           }
         ],
         "affected_versions_checked_for_updated_at": "2026-12-19T08:38:26.873",
+        "references": [
+          "https://github.com/nltk/nltk/security/advisories/GHSA-rrv8-h7p8-rx55",
+          "https://www.vulncheck.com/advisories/nltk-before-3.10.0-redos-via-text-findall-unvalidated-regex",
+          "http://www.openwall.com/lists/oss-security/2026/09/01/3"
+        ],
         "patch_info": {
           "status": "fix_commit_available",
           "source": "OSV",
@@ -178745,8 +178781,8 @@
       ],
       "published_at": "2026-08-26T05:18:28.127",
       "updated_at": "2026-12-19T08:38:28.007",
-      "collected_at": "2026-12-19T16:00:58.096Z",
-      "content_hash": "08d807d8205d1a9e66dc122a879f6f6cbac8ace9a05ad3f821ee7eb02bf15659",
+      "collected_at": "2026-12-20T08:27:32.093Z",
+      "content_hash": "8613b72dd3282c1a46ff9193bce5c5ff56633be7be2b04536fafd831d3eee4e3",
       "data": {
         "title": "CVE-2026-80214",
         "description": "LibreNMS’s Virtualization Discovery module is vulnerable to command line injection. An authenticated admin user can execute arbitrary code on the host server.",
@@ -178754,12 +178790,16 @@
         "severity": "high",
         "cvss": 8.6,
         "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-78"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:28.007",
         "references": [
           "https://github.com/librenms/librenms/security/advisories/GHSA-7hmq-j399-mqwf",
           "https://projectblack.io/blog/librenms-authenticated-rce-26-5-0/#rce-by-command-line-injection-2641"
         ],
-        "affected_versions": [],
-        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:28.007",
         "patch_info": {
           "status": "fix_commit_available",
           "source": "OSV",
@@ -178830,8 +178870,8 @@
       ],
       "published_at": "2026-08-26T09:16:48.880",
       "updated_at": "2026-12-19T08:38:29.310",
-      "collected_at": "2026-12-19T16:00:58.096Z",
-      "content_hash": "6c73985ad3310ec420c8e563ab3be45fc0b0352f59bcf57d9e57fa317dda8cfe",
+      "collected_at": "2026-12-20T08:27:32.093Z",
+      "content_hash": "353bc94b28eb337b810284af06481038ea2aa930410a3d2a2131fb78cbf0dbdf",
       "data": {
         "title": "CVE-2026-80234",
         "description": "CAYIN CMS-WS and CMS-SE developed by CAYIN Technology have a Missing Authentication vulnerability. Unauthenticated remote attackers can obtain media file lists via specific functionality, resulting in partial information disclosure.",
@@ -178839,12 +178879,16 @@
         "severity": "medium",
         "cvss": 6.9,
         "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-306"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:29.310",
         "references": [
           "https://www.twcert.org.tw/en/cp-139-11136-f7bd2-2.html",
           "https://www.twcert.org.tw/tw/cp-132-11130-4bcde-1.html"
         ],
-        "affected_versions": [],
-        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:29.310",
         "patch_info": {
           "status": "unknown",
           "source": "OSV",
@@ -178865,8 +178909,8 @@
       ],
       "published_at": "2026-08-26T09:16:49.027",
       "updated_at": "2026-12-19T08:38:29.477",
-      "collected_at": "2026-12-19T16:00:58.096Z",
-      "content_hash": "b45a9146db477e50647707855a95223c3b8d50e64f6a98112868c7320f05cd04",
+      "collected_at": "2026-12-20T08:27:32.093Z",
+      "content_hash": "98c0a2d2e2460d3ef22b894a25bef5d71abd194c8bd7a4215018d56ceaa2fc11",
       "data": {
         "title": "CVE-2026-80235",
         "description": "EFence developed by Thinking Software Technology has an Arbitrary File Upload vulnerability. Unauthenticated remote attackers can upload and execute web shell backdoors, thereby enabling arbitrary code execution on the server.",
@@ -178874,12 +178918,16 @@
         "severity": "critical",
         "cvss": 9.3,
         "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-434"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:29.477",
         "references": [
           "https://www.twcert.org.tw/en/cp-139-11137-c6e5f-2.html",
           "https://www.twcert.org.tw/tw/cp-132-11133-e0167-1.html"
         ],
-        "affected_versions": [],
-        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:29.477",
         "patch_info": {
           "status": "unknown",
           "source": "OSV",
@@ -179093,8 +179141,8 @@
       ],
       "published_at": "2026-08-26T10:16:42.947",
       "updated_at": "2026-12-19T08:38:36.990",
-      "collected_at": "2026-12-19T16:00:58.096Z",
-      "content_hash": "120089aa4369815dcd24fa38b7d9a5660145e9dfa79943076f3cfeca54edaa32",
+      "collected_at": "2026-12-20T08:27:32.093Z",
+      "content_hash": "b03fb59bde58ea66cd4e42dc0f33e4fcfbd1e8cc11d35e6edf14cac01fd7287d",
       "data": {
         "title": "CVE-2026-80348",
         "description": "TarsWeb enforces its per-application roles by calling AuthService from individual controller methods, and four methods in app/controller/patch/PatchController.js make no such call. uploadAndPublish accepts a package upload and then builds and dispatches a deployment task to every server matching the supplied application and module name, while its sibling uploadPatchPackage, which only stores the package, does check developer authorization first. The only precondition uploadAndPublish enforces is that the named server is registered, and any registered server in the installation satisfies it. downloadPackage and deletePatchPackage select a package by an unscoped sequential primary key covering every application's uploads, and setPatchPackageDefault changes which package a given application deploys by default. Any authenticated account, including one holding a role scoped to a single unrelated application, can therefore push a package to and trigger its deployment on any server the console manages, retrieve or delete any other application's package, and change which package is deployed by default.",
@@ -179102,14 +179150,18 @@
         "severity": "high",
         "cvss": 8.7,
         "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-862"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:36.990",
         "references": [
           "https://github.com/TarsCloud/TarsWeb",
           "https://github.com/TarsCloud/TarsWeb/blob/v3.0.16/app/controller/patch/PatchController.js",
           "https://github.com/TarsCloud/TarsWeb/issues/213",
           "https://www.vulncheck.com/advisories/tarsweb-through-3.0.16-missing-authorization-on-patch-deploy-download-and-delete-endpoints"
         ],
-        "affected_versions": [],
-        "affected_versions_checked_for_updated_at": "2026-12-19T08:38:36.990",
         "patch_info": {
           "status": "no_fixed_version_listed",
           "source": "OSV",
