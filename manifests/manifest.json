@@ -1,22 +1,22 @@
 {
   "dataset": "sift-intelligence",
   "schema_version": "1.0",
-  "dataset_version": 13,
-  "generated_at": "2026-12-21T01:33:37Z",
+  "dataset_version": 14,
+  "generated_at": "2026-12-21T17:52:20Z",
   "checksum_algorithm": "sha256",
   "latest_snapshot": "snapshots/latest.json",
-  "latest_delta": "deltas/update-13.json",
+  "latest_delta": "deltas/update-14.json",
   "minimum_client_version": 1,
   "files": [
     {
       "path": "snapshots/latest.json",
-      "size": 10439663,
-      "sha256": "e6e489f36eb5932a0ed3e5e6b740e5c0e518755ddb82c8c48a729bed4fea2e51"
+      "size": 11370189,
+      "sha256": "4bcd2beec3125ca19fa076bb7e0e59a14d6a548dcfbe58fbe86d05d164c532c1"
     },
     {
-      "path": "deltas/update-13.json",
-      "size": 11082462,
-      "sha256": "ae367d339684e72a2f7b7166d94d072621c43a2c101c166486934ab700060b26"
+      "path": "deltas/update-14.json",
+      "size": 12074938,
+      "sha256": "7d03120453c0be16f2ae81797b7e1fbc0c88e4442ce095fb87695c61814694d6"
     }
   ]
 }
