@@ -66,7 +66,7 @@ def record_path(data_dir, record):
 def main():
     parser = argparse.ArgumentParser(description="Mirror all permanently retained Cloudflare records")
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
-    parser.add_argument("--api-url", default=os.environ.get("SIFT_API_URL", "https://sift.crowofjudgment.ir"))
+    parser.add_argument("--api-url", default=os.environ.get("SIFT_API_URL", "https://sift-intelligence-api.erfannahidi20.workers.dev"))
     args = parser.parse_args()
 
     manifest = get_worker_json(args.api_url, "/v1/manifest")
