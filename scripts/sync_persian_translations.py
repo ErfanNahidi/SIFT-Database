@@ -17,7 +17,7 @@ def get_json(url):
 
 def main():
     root = Path(__file__).resolve().parents[1]
-    api = os.environ.get("SIFT_API_URL", "https://sift.crowofjudgment.ir").rstrip("/")
+    api = os.environ.get("SIFT_API_URL", "https://api.siftapp.ir").rstrip("/")
     translations = []
     cursor = None
     while True:
