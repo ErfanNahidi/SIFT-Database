@@ -3,7 +3,7 @@ name: Mirror Permanent Intelligence to GitHub
 on:
   workflow_dispatch:
   schedule:
-    - cron: "15,45 * * * *"
+    - cron: "15 */2 * * *"
 
 permissions:
   contents: write
