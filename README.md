@@ -34,9 +34,9 @@ Mirrored records are stored by publication date to keep the repository navigable
 `data/advisories/` for advisory records). The sync job relocates a record if its
 publication date changes; older records remain in the repository indefinitely.
 
-## Automated Cloudflare mirror
+## GitHub archive and Cloudflare mirror
 
-Cloudflare Worker is the source of intelligence records. `.github/workflows/nvd-retention.yml` runs at minutes 15 and 45, reads all permanently retained records and Persian translations from separate API endpoints, and mirrors them under `data/vulnerabilities/` and `translations/fa/latest.json`. The mirror never deletes historical records based on age. It rebuilds the English snapshot only when English records change; translation-only updates do not alter the English dataset version. The Android app reads the English snapshot and fetches the Persian snapshot only when Persian is selected; normal app syncs do not call Cloudflare.
+This repository is the permanent CVE archive and distribution source. `.github/workflows/nvd-retention.yml` runs every two hours and copies new or changed records from the Cloudflare Worker into `data/vulnerabilities/`. The Worker checks its 48-hour retention window every two hours and clears CVEs from D1 when due; this workflow only adds or updates GitHub files and never removes older CVEs. Persian translations are merged into the GitHub snapshot so D1 cleanup does not remove older translations. English snapshots are rebuilt when records change; translation-only updates do not alter the English dataset version. The Android app reads the English snapshot and fetches the Persian snapshot only when Persian is selected; normal app syncs do not call Cloudflare.
 
 ## Synthetic data policy
 

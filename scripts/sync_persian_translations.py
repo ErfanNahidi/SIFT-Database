@@ -35,13 +35,30 @@ def main():
 
     output = root / "translations" / "fa" / "latest.json"
     output.parent.mkdir(parents=True, exist_ok=True)
+    existing = []
+    if output.exists():
+        try:
+            previous = json.loads(output.read_text(encoding="utf-8"))
+            if isinstance(previous, dict) and isinstance(previous.get("translations"), list):
+                existing = previous["translations"]
+        except (OSError, json.JSONDecodeError):
+            existing = []
+    merged = {
+        item["record_id"]: item
+        for item in existing
+        if isinstance(item, dict) and isinstance(item.get("record_id"), str)
+    }
+    for item in translations:
+        if isinstance(item, dict) and isinstance(item.get("record_id"), str):
+            merged[item["record_id"]] = item
+    all_translations = [merged[key] for key in sorted(merged)]
     output.write_text(json.dumps({
         "schema_version": "1.0",
         "language": "fa",
-        "generated_at": max((item.get("translated_at", "") for item in translations), default=""),
-        "translations": translations,
+        "generated_at": max((item.get("translated_at", "") for item in all_translations), default=""),
+        "translations": all_translations,
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Mirrored {len(translations)} Persian translation(s)")
+    print(f"Merged {len(translations)} current translation(s); retained {len(all_translations)} total on GitHub")
 
 
 if __name__ == "__main__":
