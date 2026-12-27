@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "dataset_version": 25,
-  "generated_at": "2026-12-24T11:52:29Z",
+  "dataset_version": 26,
+  "generated_at": "2026-12-27T14:53:51Z",
   "records": [
     {
       "schema_version": "1.0",
@@ -41808,6 +41808,267 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-107872",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T08:19:29.960",
+      "updated_at": "2026-12-24T08:19:29.960",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "c08bf6b6a970377da217f12648e33588b39841406f62aa7819ac69535ddb3897",
+      "data": {
+        "title": "CVE-2026-107872",
+        "description": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 does not neutralize line breaks in the SSL protocols setting of a saved connection before passing it to the script that starts the Administrator. A local attacker who can modify the launcher's saved connections file can add arbitrary Java Virtual Machine options, which can lead to code execution as the user who launches that connection. The same value supplied by a server in a JNLP file is not affected.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.8,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-88"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T08:19:29.960",
+        "references": [
+          "https://successcommunity.nextgen.com/s/article/Mirth-Plug-In-Central"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-107873",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T08:19:31.100",
+      "updated_at": "2026-12-24T08:19:31.100",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "c5d50a492836c6ad3b8f0d75e9815ee08a120be19961bbf0aad0d91cc8d9fa6e",
+      "data": {
+        "title": "CVE-2026-107873",
+        "description": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.0 performs a JNDI LDAP lookup, with referral following enabled, to the address given in the CRL distribution point of a code-signing certificate. An attacker who gets the launcher to validate a JAR file signed with a crafted certificate can make it connect to an LDAP server of the attacker's choice. The outbound LDAP request was demonstrated; code execution was not demonstrated.",
+        "status": "known",
+        "severity": "low",
+        "cvss": 3.1,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-74"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T08:19:31.100",
+        "references": [
+          "https://successcommunity.nextgen.com/s/article/Mirth-Plug-In-Central"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-107874",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T08:19:31.260",
+      "updated_at": "2026-12-24T08:19:31.260",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "62202b57ab85fd13bf94c289041c2f7807fe6c7738031190acde7156583fd058",
+      "data": {
+        "title": "CVE-2026-107874",
+        "description": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 parses JNLP files with external entity processing enabled. A malicious server, or an attacker able to modify the JNLP response, can cause the launcher to read local files that the user can access when the user launches a connection to that server. Reading local files into the parsed document was demonstrated.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.4,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-611"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T08:19:31.260",
+        "references": [
+          "https://successcommunity.nextgen.com/s/article/Mirth-Plug-In-Central"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-107876",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T08:19:31.410",
+      "updated_at": "2026-12-24T08:19:31.410",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "7731655d6bf4ffef34a3d6cecca6e09842c7aa509f7336c9e03bddd231f0bfd7",
+      "data": {
+        "title": "CVE-2026-107876",
+        "description": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 on macOS writes the title element of a server-supplied JNLP file to a JVM options file without neutralizing line breaks. A malicious server, or an attacker able to modify the JNLP response, can add arbitrary Java Virtual Machine options, which can lead to code execution as the user who launches the connection. Writing the added options to the file was demonstrated; code execution on macOS was not demonstrated.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 8.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-88"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T08:19:31.410",
+        "references": [
+          "https://successcommunity.nextgen.com/s/article/Mirth-Plug-In-Central"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-107879",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T08:19:31.553",
+      "updated_at": "2026-12-24T08:19:31.553",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "28a7275101844aed7c6e1852afa80cbc95a17fc020af1bb4907b437eda209178",
+      "data": {
+        "title": "CVE-2026-107879",
+        "description": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 loads and saves its user truststore with a fixed empty password, so the integrity check of the file gives no protection. A local attacker who can write to the truststore file can replace it with one that contains certificates of the attacker's choice, and the launcher loads it without an error.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.1,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-321"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T08:19:31.553",
+        "references": [
+          "https://successcommunity.nextgen.com/s/article/Mirth-Plug-In-Central"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-107880",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T08:19:31.710",
+      "updated_at": "2026-12-24T08:19:31.710",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "135a274ad2c7342a89016b2b65c44e75fce94a30083ba802b9046fba3c5e5b33",
+      "data": {
+        "title": "CVE-2026-107880",
+        "description": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 ignores certificate path validation errors for one third-party JAR file signed with an Eviware certificate that expired in 2012, when the server reports certain old Mirth Connect versions. An attacker who holds the private key of that certificate and can supply JAR files to the launcher could have a malicious file accepted. The issue was identified by code review; exploitation was not demonstrated because it requires that private key.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.9,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-295"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T08:19:31.710",
+        "references": [
+          "https://successcommunity.nextgen.com/s/article/Mirth-Plug-In-Central"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-107881",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T08:19:31.863",
+      "updated_at": "2026-12-24T08:19:31.863",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "55eca03a6fc9b0b10ccd73b40c23d0b7df46fbe83c6f75c445ce36ec571e8d15",
+      "data": {
+        "title": "CVE-2026-107881",
+        "description": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 accepts JAR files signed with self-signed certificates whenever the allow-self-signed Java system property exists, whatever its value, including false, and shows no warning. A local attacker who can influence the launcher's Java system properties can weaken its code-signing checks without the user noticing.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.6,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-1188"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T08:19:31.863",
+        "references": [
+          "https://successcommunity.nextgen.com/s/article/Mirth-Plug-In-Central"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-107882",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T08:19:32.013",
+      "updated_at": "2026-12-24T08:19:32.013",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "c8bf599c86a62787ea60a273330878cc5eb804f712379f97b205150fc5ec5b50",
+      "data": {
+        "title": "CVE-2026-107882",
+        "description": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 gives no warning when it is started with the allow-incorrect-digest command-line option, which is intended only for development and testing. A user who starts the launcher with this option is not told that JAR files that fail digest verification will be accepted.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 4.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-357"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T08:19:32.013",
+        "references": [
+          "https://successcommunity.nextgen.com/s/article/Mirth-Plug-In-Central"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-107883",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T08:19:32.170",
+      "updated_at": "2026-12-24T08:19:32.170",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "73e237680d18bad69226cd1969eb99fb59b68aa2b513664bf0af9e14eabf1dd4",
+      "data": {
+        "title": "CVE-2026-107883",
+        "description": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 stores its user truststore at a path relative to the working directory, typically the installation directory, and does not restrict the file's permissions. On a shared system where other local users can write to that directory, a local attacker can replace the truststore that other users of the launcher rely on.",
+        "status": "known",
+        "severity": "low",
+        "cvss": 3.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-732"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T08:19:32.170",
+        "references": [
+          "https://successcommunity.nextgen.com/s/article/Mirth-Plug-In-Central"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-107884",
       "record_type": "vulnerability",
       "source_ids": [
@@ -44334,6 +44595,67 @@
           "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/420",
           "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/1001"
         ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-110953",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T11:17:20.230",
+      "updated_at": "2026-12-24T11:17:21.833",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "fb0d5335416425d7b70218c61513ac91c3bc6d11bf24e2c3a58910e584190c7a",
+      "data": {
+        "title": "CVE-2026-110953",
+        "description": "A flaw has been found in 777genius agent-teams-ai up to 2.17.10. Affected by this vulnerability is an unknown functionality of the file src/main/services/infrastructure/HttpServer.ts of the component Control Plane. Executing a manipulation can lead to missing authentication. The attack is only possible within the local network. The exploit has been published and may be used.",
+        "status": "known",
+        "severity": "low",
+        "cvss": 2,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-287",
+          "CWE-306"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T11:17:21.833",
+        "references": [
+          "https://drive.google.com/drive/folders/1L0LpZm9ZMqPnPeLfzKz_Tz1MiBUCGVfI?usp=sharing",
+          "https://github.com/777genius/agent-teams-ai/",
+          "https://github.com/777genius/agent-teams-ai/pull/923",
+          "https://vuldb.com/cve/CVE-2026-110953",
+          "https://vuldb.com/submit/1003918",
+          "https://vuldb.com/vuln/464993",
+          "https://vuldb.com/vuln/464993/cti"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-110954",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T11:17:21.913",
+      "updated_at": "2026-12-24T11:17:21.913",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "bf84588162e74c728cb347bc0c09a82d088eee03960949aa49e17fb092dd1fc2",
+      "data": {
+        "title": "CVE-2026-110954",
+        "description": "Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: CVE-2026-116228. Reason: This candidate is a reservation duplicate of CVE-2026-116228. Notes: All CVE users should reference CVE-2026-116228 instead of this candidate. All references and descriptions in this candidate have been removed to prevent accidental usage.",
+        "status": "rejected",
+        "severity": "unknown",
+        "cvss": null,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T11:17:21.913",
+        "references": []
       }
     },
     {
@@ -150911,9 +151233,9 @@
         "nvd"
       ],
       "published_at": "2026-11-19T16:19:45.853",
-      "updated_at": "2026-12-23T17:18:03.730",
-      "collected_at": "2026-12-23T18:00:56.365Z",
-      "content_hash": "9d0525cac4f81f351da889c5f9fb22605f218c0aae3100c85c3e7f6f4c7c923f",
+      "updated_at": "2026-12-24T06:18:05.380",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "2ba503dc660257cfedf85dd06ac5d942185765a54a1adcff1d8f3a1a736f99d9",
       "data": {
         "title": "CVE-2026-128884",
         "description": "A flaw was found in the cert-manager Operator's IstioCSR reconciler. The controller watches IstioCSR resources cluster-wide and, on reconcile, creates a ServiceAccount in the resource namespace and binds it with a ClusterRoleBinding to a ClusterRole that grants cluster-wide ConfigMap create, list, and watch, plus TokenReview create, without checking that the requesting user is authorized for those privileges. Tenant-supplied IstioCSR fields can also influence generated RBAC aggregation labels and can direct Role creation and Secret reads to namespaces other than the resource namespace.",
@@ -150926,7 +151248,7 @@
           "CWE-269"
         ],
         "affected_versions": [],
-        "affected_versions_checked_for_updated_at": "2026-12-23T17:18:03.730",
+        "affected_versions_checked_for_updated_at": "2026-12-24T06:18:05.380",
         "references": [
           "https://access.redhat.com/errata/RHSA-2026:119800",
           "https://access.redhat.com/errata/RHSA-2026:119802",
@@ -150936,6 +151258,7 @@
           "https://access.redhat.com/errata/RHSA-2026:120201",
           "https://access.redhat.com/errata/RHSA-2026:120202",
           "https://access.redhat.com/errata/RHSA-2026:120204",
+          "https://access.redhat.com/errata/RHSA-2026:122500",
           "https://access.redhat.com/security/cve/CVE-2026-128884",
           "https://access.redhat.com/security/cve/CVE-2026-133354",
           "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
@@ -219564,6 +219887,35 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-139945",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:05.300",
+      "updated_at": "2026-12-24T09:18:06.337",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "e881473d350b6e768eb11a031597098ca205b0df649239fd85c14a8b77e289e4",
+      "data": {
+        "title": "CVE-2026-139945",
+        "description": "Cross-site request forgery (CSRF) in the user message endpoints in Checkmk <2.5.0p25, <2.4.0p45 and 2.3.0 (EOL) allows an unauthenticated attacker to delete a user's messages or, in 2.5.0 only, mark them as read, on behalf of an authenticated user who visits a malicious page.",
+        "status": "known",
+        "severity": "low",
+        "cvss": 2.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-352"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:06.337",
+        "references": [
+          "https://werks.checkmk.com/werk/23303"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-139946",
       "record_type": "vulnerability",
       "source_ids": [
@@ -261212,6 +261564,93 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-146421",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T07:17:26.707",
+      "updated_at": "2026-12-24T07:17:26.707",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "45b76819f51c11f6b42da094563d749e73a8cbb43d165450041860d08b0530b5",
+      "data": {
+        "title": "CVE-2026-146421",
+        "description": "An OS command injection vulnerability in the ping diagnostic handler of the Boa web server in D-Link DIR-825M hardware revision B2 with firmware IQ_V1.1.4 allows a remote attacker with administrator credentials to run arbitrary commands as root by sending a crafted ipVer parameter to /boafrm/formPingDiagnosticRun. The value is inserted into a shell command without validation. Firmware IQ_V1.1.6 (build 20261130163758) no longer builds a shell command from this parameter. The product is no longer supported by the vendor.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.2,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-78"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T07:17:26.707",
+        "references": [
+          "https://support.dlink.com/resource/SECURITY_ADVISEMENTS/DIR-825M/DIR-825M_REVAx_FIRMWARE_v1.1.6_20261130163758.zip"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-146422",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T07:17:28.930",
+      "updated_at": "2026-12-24T07:17:28.930",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "161ab2f62de9d15063c212e36c4e93c7f9456c87d16d5fb056c1a190b3ab50b0",
+      "data": {
+        "title": "CVE-2026-146422",
+        "description": "An OS command injection vulnerability in the traceroute diagnostic handler of the Boa web server in D-Link DIR-825M hardware revision B2 with firmware IQ_V1.1.4 allows a remote attacker with administrator credentials to run arbitrary commands as root by sending a crafted ipVer parameter to /boafrm/formTracerouteDiagnosticRun. The value is inserted into a shell command without validation. Firmware IQ_V1.1.6 (build 20261130163758) no longer builds a shell command from this parameter. The product is no longer supported by the vendor.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.2,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-78"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T07:17:28.930",
+        "references": [
+          "https://support.dlink.com/resource/SECURITY_ADVISEMENTS/DIR-825M/DIR-825M_REVAx_FIRMWARE_v1.1.6_20261130163758.zip"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-146423",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T07:17:29.210",
+      "updated_at": "2026-12-24T07:17:29.210",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "02fd9f33b7afa94a9d1027adaa29f02a55b14cc6ec67a62cd39bac781cb6f83a",
+      "data": {
+        "title": "CVE-2026-146423",
+        "description": "D-Link DIR-825M firmware IQ_V1.1.4 and IQ_V1.1.6 contains a hard-coded TLS private key for the HTTPS administration interface (/etc/privateKey.key), which is the same on every device that runs the same firmware image. An attacker who extracts the key from the firmware and can intercept network traffic can impersonate the administration interface and read or change administrator traffic. The two firmware versions contain different keys, but each key is static. The product is no longer supported by the vendor.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.4,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-321"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T07:17:29.210",
+        "references": [
+          "https://support.dlink.com/resource/SECURITY_ADVISEMENTS/DIR-825M/DIR-825M_REVAx_FIRMWARE_v1.1.6_20261130163758.zip"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-146426",
       "record_type": "vulnerability",
       "source_ids": [
@@ -276701,6 +277140,38 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-149253",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T06:18:06.850",
+      "updated_at": "2026-12-24T06:18:06.850",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "c4a4739d7fb089a3371b32c659260b31dcc790d6964a18895df3046adceeee05",
+      "data": {
+        "title": "CVE-2026-149253",
+        "description": "A vulnerability exists in ASTEMPO SMART plus and in the ポニークリーニング applications for Android and iOS based on it, where credentials are insufficiently protected, and an attacker may be able to obtain credentials stored within the application.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.1,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-522"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T06:18:06.850",
+        "references": [
+          "https://apps.apple.com/jp/app/id1490806839",
+          "https://jvn.jp/en/jp/JVN57662308/",
+          "https://play.google.com/store/apps/details?id=jp.digijapan.android.cl_smart.pony0418&hl=en",
+          "https://www.digi-cleaning.com/product/astempo-smart-plus/"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-149254",
       "record_type": "vulnerability",
       "source_ids": [
@@ -277010,6 +277481,93 @@
         "affected_products": [],
         "references": [
           "https://www.moxa.com/en/support/product-support/security-advisory/mpsa-269360-cve-2026-149296-denial-of-service-vulnerability-in-protocol-gateway-via-tcp-reset-handling"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-149298",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:06.373",
+      "updated_at": "2026-12-24T09:18:06.373",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "56957266bd3a1d96092e6987c7d2ffbe876bd55e6a6a119e7075adc11aff361e",
+      "data": {
+        "title": "CVE-2026-149298",
+        "description": "An access-control vulnerability in Foxit Admin Console’s cloud Phee message bus allows unauthenticated remote attackers to obtain a valid messaging token and access notification topics across tenants. Successful exploitation may expose customer notifications and allow forged notifications or upgrade events to be published.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 8.2,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-306"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:06.373",
+        "references": [
+          "https://www.foxit.com/support/security-bulletins.html"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-149299",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:06.573",
+      "updated_at": "2026-12-24T09:18:06.573",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "6457a37791fa5d9588bd2c591ce08c9e49547e7d168cd528c2944e57bde541f6",
+      "data": {
+        "title": "CVE-2026-149299",
+        "description": "A NoSQL injection vulnerability in Foxit PDF Editor Cloud's Template Gallery allows unauthenticated remote attackers to manipulate database queries and retrieve template records beyond the intended results, potentially resulting in unauthorized information disclosure.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-943"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:06.573",
+        "references": [
+          "https://www.foxit.com/support/security-bulletins.html"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-149300",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:06.730",
+      "updated_at": "2026-12-24T09:18:06.730",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "a049a6249476d807f74b66b204a7cb5da068721a1b8caf2c7ef5f6d8c1fdc79b",
+      "data": {
+        "title": "CVE-2026-149300",
+        "description": "The Foxit Account password-reset flow contains insufficient object-level authorization, allows an unauthenticated remote attacker to access another user’s profile information, potentially exposing sensitive information.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-639"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:06.730",
+        "references": [
+          "https://www.foxit.com/support/security-bulletins.html"
         ]
       }
     },
@@ -283857,6 +284415,35 @@
             }
           ]
         }
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-150096",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:06.887",
+      "updated_at": "2026-12-24T09:18:06.887",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "5e620353da88267ef5435c49560ee9e86c3460a686047dd106d657e16e2b7b92",
+      "data": {
+        "title": "CVE-2026-150096",
+        "description": "An improper workflow enforcement vulnerability in Foxit Account allows unauthenticated remote attackers to bypass email verification during account registration. This may enable automated account creation and abuse of registration-based services or benefits.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-841"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:06.887",
+        "references": [
+          "https://www.foxit.com/support/security-bulletins.html"
+        ]
       }
     },
     {
@@ -307480,6 +308067,35 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-152345",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T08:19:32.340",
+      "updated_at": "2026-12-24T08:19:32.510",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "4eab4ec33b2fad8214ab6c8627e2a2cf76528ca5cac2c595e774a32a8e078c24",
+      "data": {
+        "title": "CVE-2026-152345",
+        "description": "Missing Authorization vulnerability in ThemeGrill Masteriyo - LMS learning-management-system allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Masteriyo - LMS: from n/a before 3.5.3.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 4.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-862"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T08:19:32.510",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/learning-management-system/vulnerability/wordpress-masteriyo-lms-plugin-3-5-3-broken-access-control-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-152346",
       "record_type": "vulnerability",
       "source_ids": [
@@ -309345,6 +309961,35 @@
             }
           ]
         }
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-152424",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:07.040",
+      "updated_at": "2026-12-24T09:18:07.180",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "8c50133cbd15d17eea1da82ef706d57cd561c91082d00ebf9b3811a35e74d49a",
+      "data": {
+        "title": "CVE-2026-152424",
+        "description": "Missing Authorization vulnerability in ThemeGrill Masteriyo - LMS learning-management-system allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Masteriyo - LMS: from n/a before 3.5.3.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 4.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-862"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:07.180",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/learning-management-system/vulnerability/wordpress-masteriyo-lms-plugin-3-5-3-broken-access-control-vulnerability-4?_s_id=cve"
+        ]
       }
     },
     {
@@ -311956,6 +312601,35 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-152523",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:07.210",
+      "updated_at": "2026-12-24T09:18:07.350",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "b76594893d570c122e3278ebb276deca1c959d7014d22c22c94705919026db32",
+      "data": {
+        "title": "CVE-2026-152523",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in mofis Style Contact Form 7 customizer-block-cf7 allows Code Injection.This issue affects Style Contact Form 7: from n/a before 1.4.2.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:07.350",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/customizer-block-cf7/vulnerability/wordpress-style-contact-form-7-plugin-1-4-2-content-injection-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-152524",
       "record_type": "vulnerability",
       "source_ids": [
@@ -312270,6 +312944,64 @@
         "affected_versions_checked_for_updated_at": "2026-12-22T14:19:50.433",
         "references": [
           "https://patchstack.com/database/wordpress/plugin/mega-elements-addons-for-elementor/vulnerability/wordpress-mega-elements-plugin-1-3-5-content-injection-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-152551",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:07.380",
+      "updated_at": "2026-12-24T09:18:07.527",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "e327a9bb2f46bcf33449de97c6bf1610a2b6e41798ae56a2b84719035b726bea",
+      "data": {
+        "title": "CVE-2026-152551",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Store Locator WP Store Locator wp-store-locator allows Stored XSS.This issue affects WP Store Locator: from n/a before 3.1.3.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 6.5,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-79"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:07.527",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/wp-store-locator/vulnerability/wordpress-wp-store-locator-plugin-3-1-3-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-152552",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:07.560",
+      "updated_at": "2026-12-24T09:18:07.710",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "9e7c8a77d837f0f34f23e16b98ba9b380503d0a8e6abfeaa10e6e38860a5557d",
+      "data": {
+        "title": "CVE-2026-152552",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Store Locator WP Store Locator wp-store-locator allows Stored XSS.This issue affects WP Store Locator: from n/a before 3.1.3.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 6.5,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-79"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:07.710",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/wp-store-locator/vulnerability/wordpress-wp-store-locator-plugin-3-1-3-cross-site-scripting-xss-vulnerability?_s_id=cve"
         ]
       }
     },
@@ -315407,6 +316139,42 @@
           "fixed_versions": [],
           "packages": []
         }
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-152706",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:07.753",
+      "updated_at": "2026-12-24T09:18:08.050",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "2a76bc24ba39412b9c266d18fb1320058112b87f180d1ae890ec4aa09eef1969",
+      "data": {
+        "title": "CVE-2026-152706",
+        "description": "A vulnerability was found in cvat-ai cvat up to 2.86.0. This impacts the function GcsCloudStorageClient.__init of the file cvat/apps/engine/cloud_provider.py of the component Google Cloud Storage Integration. Performing a manipulation of the argument token_uri results in server-side request forgery. The attack may be initiated remotely. The exploit has been made public and could be used. Upgrading to version 2.87.0 will fix this issue. The patch is named 95ab42c2bdb00fa455f508df413b5b9b0106ab91. It is advisable to upgrade the affected component. The vendor was contacted early, responded in a very professional manner and quickly released a fixed version of the affected product.",
+        "status": "known",
+        "severity": "low",
+        "cvss": 2.1,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-918"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:08.050",
+        "references": [
+          "https://github.com/cvat-ai/cvat/",
+          "https://github.com/cvat-ai/cvat/commit/95ab42c2bdb00fa455f508df413b5b9b0106ab91",
+          "https://github.com/cvat-ai/cvat/releases/tag/v2.87.0",
+          "https://github.com/cvat-ai/cvat/security/advisories/GHSA-h9qq-p49c-26p6",
+          "https://vuldb.com/cve/CVE-2026-152706",
+          "https://vuldb.com/submit/1124068",
+          "https://vuldb.com/vuln/464914",
+          "https://vuldb.com/vuln/464914/cti"
+        ]
       }
     },
     {
@@ -339668,6 +340436,35 @@
         "references": [
           "https://jvn.jp/en/jp/JVN15964389/",
           "https://wordpress.org/plugins/ninja-forms/"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-154842",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T07:17:29.473",
+      "updated_at": "2026-12-24T07:17:29.473",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "6a46e66b51a578d775be2228533471bbd257359dc40a11a15b566a4fcd1949b1",
+      "data": {
+        "title": "CVE-2026-154842",
+        "description": "A path traversal vulnerability exists in Simple Scanner Utility v1.0.3.1 and earlier, which allows an attacker to write arbitrary data to folders for which the executing user has permissions.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 8.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-22"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T07:17:29.473",
+        "references": [
+          "https://www.fujifilm.com/fbkr/ko/news/important-news/support-notice/2026/12/simple-scanner-utility-vulnerability"
         ]
       }
     },
@@ -390209,6 +391006,35 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-157157",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:08.120",
+      "updated_at": "2026-12-24T09:18:08.297",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "c39efe7cc43fd0c306c8653fb7f6561bb275d773e9eb7f8485a7ac81931e6676",
+      "data": {
+        "title": "CVE-2026-157157",
+        "description": "Missing Authorization vulnerability in ThemeGrill Masteriyo - LMS learning-management-system allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Masteriyo - LMS: from n/a before 3.5.3.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 4.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-862"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:08.297",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/learning-management-system/vulnerability/wordpress-masteriyo-lms-plugin-3-5-3-broken-access-control-vulnerability-3?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-157162",
       "record_type": "vulnerability",
       "source_ids": [
@@ -390704,6 +391530,35 @@
         "affected_versions_checked_for_updated_at": "2026-12-22T14:20:14.423",
         "references": [
           "https://patchstack.com/database/wordpress/plugin/the-plus-addons-for-block-editor/vulnerability/wordpress-nexter-blocks-plugin-5-0-19-content-injection-vulnerability-2?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-157178",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:08.340",
+      "updated_at": "2026-12-24T09:18:08.487",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "fe481e628a9a990badfebc95748f5a72f59775ecfd3a6a457f2605796cb609b3",
+      "data": {
+        "title": "CVE-2026-157178",
+        "description": "Missing Authorization vulnerability in ThemeGrill Masteriyo - LMS learning-management-system allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Masteriyo - LMS: from n/a before 3.5.3.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 4.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-862"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:08.487",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/learning-management-system/vulnerability/wordpress-masteriyo-lms-plugin-3-5-3-broken-access-control-vulnerability-2?_s_id=cve"
         ]
       }
     },
@@ -410446,6 +411301,35 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-158478",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:08.520",
+      "updated_at": "2026-12-24T09:18:08.660",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "d90f822521c60bd7c78f8986bc74ff47bb6eee2d35f67543471090c59f002a63",
+      "data": {
+        "title": "CVE-2026-158478",
+        "description": "Missing Authorization vulnerability in yalla ya! Simple Payment simple-payment allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Simple Payment: from n/a before 2.5.25.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-862"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:08.660",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/simple-payment/vulnerability/wordpress-simple-payment-plugin-2-5-25-broken-access-control-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-158483",
       "record_type": "vulnerability",
       "source_ids": [
@@ -410474,6 +411358,35 @@
           "https://github.com/ggml-org/llama.cpp/pull/34105",
           "https://github.com/ggml-org/llama.cpp/pull/35110",
           "https://www.vulncheck.com/advisories/llama-cpp-through-b13638-heap-out-of-bounds-read-write-via-ggml-rpc-tensor-stride"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-158500",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:08.697",
+      "updated_at": "2026-12-24T09:18:08.840",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "8f927e9caab8c178057ef70fec06da7a56914b995a02d35ddada1d26aa898f23",
+      "data": {
+        "title": "CVE-2026-158500",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in HT Plugins HT Contact Form 7 ht-contactform allows Code Injection.This issue affects HT Contact Form 7: from n/a before 2.11.4.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:08.840",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/ht-contactform/vulnerability/wordpress-ht-contact-form-7-plugin-2-11-4-content-injection-vulnerability?_s_id=cve"
         ]
       }
     },
@@ -412012,6 +412925,122 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-158674",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:08.873",
+      "updated_at": "2026-12-24T09:18:09.020",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "3dcae28ca5c81fe8f0fc3478e6c78e90e90323555f39660def81a7b1da8b991d",
+      "data": {
+        "title": "CVE-2026-158674",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Green Invoice Morning for WooCommerce wc-gateway-greeninvoice allows Code Injection.This issue affects Morning for WooCommerce: from n/a before 2.5.2.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:09.020",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/wc-gateway-greeninvoice/vulnerability/wordpress-morning-for-woocommerce-plugin-2-5-2-content-injection-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-158675",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:09.053",
+      "updated_at": "2026-12-24T09:18:09.193",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "71edc121f80b3ec1344839fbe08f1eaaf70502a34ea9388451888ff813e5c89c",
+      "data": {
+        "title": "CVE-2026-158675",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in HTMega HT Builder – WordPress Theme Builder for Elementor ht-builder allows Code Injection.This issue affects HT Builder – WordPress Theme Builder for Elementor: from n/a before 1.3.6.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:09.193",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/ht-builder/vulnerability/wordpress-ht-builder-wordpress-theme-builder-for-elementor-plugin-1-3-6-content-injection-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-158677",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:09.223",
+      "updated_at": "2026-12-24T09:18:09.370",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "b5fe3dd8649bfd1f987e12bdc4424f205e46038a94a49960bf1659d5d0727549",
+      "data": {
+        "title": "CVE-2026-158677",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in CozyThemes Cozy Blocks cozy-addons allows Stored XSS.This issue affects Cozy Blocks: from n/a before 2.2.35.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 6.5,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-79"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:09.370",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/cozy-addons/vulnerability/wordpress-cozy-blocks-plugin-2-2-35-cross-site-scripting-xss-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-158678",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:09.397",
+      "updated_at": "2026-12-24T09:18:09.543",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "8a949a365fac6e3ba3e8db405ae9db425bbc28a2fa575d63f13cbde11f0dc19f",
+      "data": {
+        "title": "CVE-2026-158678",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Stiofan UsersWP &#8211; Social Login userswp-social-login allows Code Injection.This issue affects UsersWP &#8211; Social Login: from n/a before 1.5.12.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:09.543",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/userswp-social-login/vulnerability/wordpress-userswp-social-login-plugin-1-5-12-content-injection-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-158679",
       "record_type": "vulnerability",
       "source_ids": [
@@ -412522,6 +413551,35 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-158758",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:09.580",
+      "updated_at": "2026-12-24T09:18:09.750",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "d7bfd52c7b2348247c79f653f91f157af8ca083099f5c98f38148446eb620d75",
+      "data": {
+        "title": "CVE-2026-158758",
+        "description": "Missing Authorization vulnerability in Asgaros Asgaros Forum asgaros-forum allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Asgaros Forum: from n/a before 3.6.2.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-862"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:09.750",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/asgaros-forum/vulnerability/wordpress-asgaros-forum-plugin-3-6-2-broken-access-control-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-158760",
       "record_type": "vulnerability",
       "source_ids": [
@@ -412604,6 +413662,35 @@
         "affected_versions_checked_for_updated_at": "2026-12-23T16:19:49.877",
         "references": [
           "https://patchstack.com/database/wordpress/plugin/appointment-hour-booking/vulnerability/wordpress-appointment-hour-booking-plugin-1-6-19-cross-site-scripting-xss-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-158773",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:09.783",
+      "updated_at": "2026-12-24T09:18:09.933",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "5f5ecf5eb3adad221597b4c315ae0c2874db2976ceb7f5da9fa3ac5f0ad45200",
+      "data": {
+        "title": "CVE-2026-158773",
+        "description": "Missing Authorization vulnerability in AtlasAiDev Text To Speech TTS Accessibility text-to-audio allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Text To Speech TTS Accessibility: from n/a before 2.4.5.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-862"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:09.933",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/text-to-audio/vulnerability/wordpress-text-to-speech-tts-accessibility-plugin-2-4-5-broken-access-control-vulnerability?_s_id=cve"
         ]
       }
     },
@@ -416001,6 +417088,35 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-158980",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:09.970",
+      "updated_at": "2026-12-24T09:18:10.130",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "b097af482d68ebb41e75e61b9e7f19639efd960963c743c5e9bd782e00afd4b2",
+      "data": {
+        "title": "CVE-2026-158980",
+        "description": "Missing Authorization vulnerability in WP Sunshine Sunshine Photo Cart sunshine-photo-cart allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Sunshine Photo Cart: from n/a before 3.8.7.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-862"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:10.130",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/sunshine-photo-cart/vulnerability/wordpress-sunshine-photo-cart-plugin-3-8-7-broken-access-control-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-158981",
       "record_type": "vulnerability",
       "source_ids": [
@@ -416597,6 +417713,35 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-159024",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:10.167",
+      "updated_at": "2026-12-24T09:18:10.313",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "2c756fd93c09367c4c305b2d046a82a8cf87c28f1943255694844c5ee00f058b",
+      "data": {
+        "title": "CVE-2026-159024",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Premmerce Premmerce Product Filter for WooCommerce premmerce-woocommerce-product-filter allows Code Injection.This issue affects Premmerce Product Filter for WooCommerce: from n/a before 3.8.6.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:10.313",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/premmerce-woocommerce-product-filter/vulnerability/wordpress-premmerce-product-filter-for-woocommerce-plugin-3-8-6-content-injection-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-159030",
       "record_type": "vulnerability",
       "source_ids": [
@@ -417117,6 +418262,93 @@
         "affected_versions_checked_for_updated_at": "2026-12-24T03:17:42.227",
         "references": [
           "https://patchstack.com/database/wordpress/plugin/tourfic/vulnerability/wordpress-tourfic-plugin-3-0-7-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159103",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:10.350",
+      "updated_at": "2026-12-24T09:18:10.510",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "5790d3f2afea5d859f49da5c66d2bb2a8703e1b58787e6b7e4a8ad034778bb1c",
+      "data": {
+        "title": "CVE-2026-159103",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in pluginsware Advanced Classifieds & Directory Pro advanced-classifieds-and-directory-pro allows Code Injection.This issue affects Advanced Classifieds & Directory Pro: from n/a before 3.5.7.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:10.510",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/advanced-classifieds-and-directory-pro/vulnerability/wordpress-advanced-classifieds-directory-pro-plugin-3-5-7-content-injection-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159107",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T07:17:29.680",
+      "updated_at": "2026-12-24T07:17:29.963",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "5aff34db904bb5f2ce9d096e185769d08e986b7fc440339150bb7097735b1b8b",
+      "data": {
+        "title": "CVE-2026-159107",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cool Plugins Linguator AI translate-words allows Code Injection.This issue affects Linguator AI: from n/a before 2.3.1.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T07:17:29.963",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/translate-words/vulnerability/wordpress-linguator-ai-plugin-2-3-1-content-injection-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159112",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:10.543",
+      "updated_at": "2026-12-24T09:18:10.723",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "84d1908c5d0f302d40a3508ab704a3977370a283f05bf00c18c375577dd7c65c",
+      "data": {
+        "title": "CVE-2026-159112",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Portfolio – WordPress Portfolio Plugin tlp-portfolio allows Stored XSS.This issue affects Portfolio – WordPress Portfolio Plugin: from n/a before 4.0.1.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 6.5,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-79"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:10.723",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/tlp-portfolio/vulnerability/wordpress-portfolio-wordpress-portfolio-plugin-plugin-4-0-1-cross-site-scripting-xss-vulnerability?_s_id=cve"
         ]
       }
     },
@@ -419206,6 +420438,35 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-159200",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:10.760",
+      "updated_at": "2026-12-24T09:18:10.917",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "6472a5e6924ceebb77b720434f339482384eef3172d900fe3927cf1e96ec743f",
+      "data": {
+        "title": "CVE-2026-159200",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Mamunur Rashid Portfolio – WordPress Portfolio Plugin tlp-portfolio allows Code Injection.This issue affects Portfolio – WordPress Portfolio Plugin: from n/a before 4.0.1.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:10.917",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/tlp-portfolio/vulnerability/wordpress-portfolio-wordpress-portfolio-plugin-plugin-4-0-1-content-injection-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-159204",
       "record_type": "vulnerability",
       "source_ids": [
@@ -419299,6 +420560,417 @@
         "references": [
           "https://github.com/tuxera/ntfs-3g/commit/1b938f54f731ba5046ed0a4439c666d7b11150eb",
           "https://github.com/tuxera/ntfs-3g/security/advisories/GHSA-jcjj-9262-6j6p"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159231",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T06:18:07.257",
+      "updated_at": "2026-12-24T06:18:07.257",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "61f9e6fd5cd6375a187b4b096eccf2b62db544b8ea2c4f27980caa167726e6c3",
+      "data": {
+        "title": "CVE-2026-159231",
+        "description": "Osmocom libosmo-sigtran before 2.3.0 has an osmo_isup_party_parse stack-based buffer overflow. NOTE: ANT-2026-CGDTNDZ9 was a separate discovery of this issue.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 8.7,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-121"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T06:18:07.257",
+        "references": [
+          "https://gitea.osmocom.org/osmocom/libosmo-sigtran/commit/a3420f745dd3b5375c6fe74fbf13317f2837eea0"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159259",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T08:19:32.973",
+      "updated_at": "2026-12-24T08:19:33.097",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "065b3f94d9b113d0366ced6fd67d3e9dbda60bb503096bd15de48310ce3be8aa",
+      "data": {
+        "title": "CVE-2026-159259",
+        "description": "MISP is vulnerable to a reflected cross-site scripting (XSS) attack through the request path in its page layout templates. The default and dashboard layout files (app/View/Layouts/default.ctp and app/View/Layouts/dashboard.ctp) construct a JavaScript variable named \"here\" from the current request's base URL, controller, and action parameters, and embed it into an inline <script> block using PHP's json_encode() with the JSON_UNESCAPED_SLASHES flag. This flag suppresses forward-slash escaping but does not escape the \"<\" and \">\" characters. When a request is made with a crafted URL path containing HTML/JavaScript metacharacters (such as \"</script>\"), the value can terminate the inline script block, allowing an attacker to inject arbitrary HTML and execute JavaScript in the context of the victim's browser. The commit message indicates this can be triggered on a 404 (not found) page, where the controller and action parameters reflect the requested path. The vulnerability is reflected because the payload is contained in the request URL and rendered back in the HTTP response. An attacker can exploit this by crafting a malicious URL and persuading a victim to visit it. Successful exploitation allows execution of arbitrary JavaScript in the victim's browser context, potentially leading to session hijacking, unauthorized actions performed on behalf of the victim, and theft of sensitive data. The actual impact depends on the privileges of the victim who visits the crafted URL.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-79"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T08:19:33.097",
+        "references": [
+          "https://github.com/MISP/MISP/commit/999eced6b7ab5d47e1e744e3efaf16d8f7075441"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159260",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T08:19:33.207",
+      "updated_at": "2026-12-24T08:19:33.207",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "810f838e5f7eaf5dd030e846f33af09a78e9072a1446500150cb8415ac2504cb",
+      "data": {
+        "title": "CVE-2026-159260",
+        "description": "Lookyloo's CapturesIndex._build_cname_chain function in lookyloo/capturecache.py resolves CNAME chains by iterating over a dictionary of known CNAME mappings using an unbounded while True loop. The loop lacks both a visited-hostname set and a maximum chain length cap. When DNS responses produce a cycle — for example, when A-record and AAAA-record lookups for two hostnames yield mutual CNAME targets (a.example.test CNAME b.example.test and b.example.test CNAME a.example.test) — the loop never terminates. Because _build_cname_chain is called after the SIGALRM-based timeout context has already exited, the capture timeout does not interrupt the infinite loop. The result is unbounded memory growth until the process is terminated by the OOM killer. The background capture-indexing worker repeatedly crashes when processing the affected capture, causing a persistent denial of service. The vulnerability is reachable through unauthenticated capture submission endpoints when the attacker controls DNS for domains included in submitted captures.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 6.9,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-400",
+          "CWE-835"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T08:19:33.207",
+        "references": [
+          "https://github.com/Lookyloo/lookyloo/commit/69be2abc21629dcb1050cb9c458f1b37630459e7"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159262",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T08:19:33.410",
+      "updated_at": "2026-12-24T08:19:33.410",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "0f61ee1720eddf173e6e5cd8e802ac10c4a252ea0a207874bc1738f088868c94",
+      "data": {
+        "title": "CVE-2026-159262",
+        "description": "The ProxySettings Pydantic model in lookyloo-models accepted a user-supplied 'bypass' field that was passed through to Playwright's browser context as a list of hosts to access without the configured proxy. Lookyloo's only_global_lookups setting (enabled by default) is intended to prevent capture of URLs pointing to private or internal IP addresses such as 127.0.0.1. However, this validation is skipped when a proxy is provided in the capture request. An unauthenticated remote attacker could exploit this by submitting a capture request to the /submit endpoint with a proxy configuration that includes a 'bypass' value set to an internal hostname or IP address (e.g., 127.0.0.1). This causes Playwright to connect directly to the internal service without routing through the proxy, bypassing the private-IP restriction. The attacker can then retrieve the response content, HAR data, and screenshots of the internal page via the /bin/<uuid>/export endpoint. This allows reading pages from services that are only reachable from the Lookyloo server or its internal network, including cloud metadata endpoints and unauthenticated admin interfaces. The vulnerability affects Lookyloo v1.43.2 with LacusCore 1.28.4 and the develop branch at commit 4173b6e with LacusCore 1.28.8, using default settings.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 8.7,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-918"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T08:19:33.410",
+        "references": [
+          "https://github.com/Lookyloo/lookyloo-models/commit/4b8e3a321492cbab10bf6d064310413ff430fefe"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159263",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T08:19:33.613",
+      "updated_at": "2026-12-24T08:19:33.613",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "f7c0b9c14aea8e32e6809b5dc9a37b73b7d9aac5476b677b7ac20f46cd89f85c",
+      "data": {
+        "title": "CVE-2026-159263",
+        "description": "LacusCore, the capture engine used by Lacus and Lookyloo, includes an 'only_global_lookups' setting (enabled by default) that is intended to prevent server-side captures of private or loopback IP addresses. In affected versions the guard that enforces this setting is conditioned on the absence of a user-supplied proxy: the private-IP check is skipped entirely whenever a proxy object is present in the capture request. An unauthenticated remote attacker who can submit a capture job (e.g. via the /submit endpoint) can therefore supply a proxy whose server address resolves to a loopback or private-range host, or supply a proxy object with a 'bypass' entry naming an internal host so that the headless browser connects to it directly. The capture engine then fetches the internal resource on the attacker's behalf and returns the resulting page content, HAR archive, and screenshot through the normal export endpoints. This constitutes a Server-Side Request Forgery that allows anonymous disclosure of services reachable only from the Lookyloo server or its internal network, such as unauthenticated admin interfaces or cloud instance-metadata endpoints. No authentication, special configuration changes, or user interaction are required; the default configuration is sufficient. The vulnerability affects LacusCore prior to 1.28.10 and the dependent Lacus and Lookyloo applications that bundle it.",
+        "status": "known",
+        "severity": "critical",
+        "cvss": 9.2,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-918"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T08:19:33.613",
+        "references": [
+          "https://github.com/Lookyloo/lookyloo/commit/0cbe2db1624c350f2cba47ee575fc0be5c81ed66",
+          "https://github.com/ail-project/LacusCore/commit/ef30ddfd18c3a5a16649a32752eac4326813bbc2",
+          "https://github.com/ail-project/lacus/commit/97dad2b777b462f91282dfa548c20d3c5018c99c"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159268",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:10.960",
+      "updated_at": "2026-12-24T09:18:10.960",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "bb55d328d3f31827ba1f378b4761a1c0289c229840e695533640d454188a6395",
+      "data": {
+        "title": "CVE-2026-159268",
+        "description": "Lookyloo is a web application for monitoring and analyzing web captures. In versions prior to 1.43.3, the investigator endpoints, including POST /tables/<table_name>/<value> (post_table), are accessible without authentication. When an unauthenticated user submits a request with a non-empty search[value] parameter to endpoints such as /tables/hostnameTable/<value>, the application performs an unbounded Redis index scan (zscan_iter without count or limit) to retrieve all capture UUIDs associated with the queried value. It then synchronously rebuilds the har2tree tree for each capture whose pickle is not yet cached, blocking the gunicorn sync worker for the duration of each rebuild.\n\nThe vulnerability is compounded by three factors: (1) the index scan has no pagination or limit, returning all UUIDs for the queried hostname, domain, TLD, IP, or URL; (2) tree rebuilds are performed synchronously in the request-handling worker via asyncio.run(_create_pickle()), with cost proportional to the number of uncached captures; (3) the Flask-Caching guard keys on request.path, so varying the <value> parameter always produces a cache miss. An unauthenticated attacker can identify high-capture-count hostnames through public pages and send concurrent requests to saturate the worker pool, causing denial of service. The impact is availability-only; no confidentiality or integrity loss occurs.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 6.9,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-400"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:10.960",
+        "references": [
+          "https://github.com/Lookyloo/lookyloo/commit/db20f3526b84e435761fa6b92b255101a95b27d9"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159276",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:11.200",
+      "updated_at": "2026-12-24T09:18:11.200",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "c81c9d241e12069a75a92eed01c672659d30decd1a19e6178dd7907e6645372b",
+      "data": {
+        "title": "CVE-2026-159276",
+        "description": "Lookyloo's anonymous \"pull from another instance\" feature (website/web/__init__.py, __get_remote_capture) is intended to restrict outbound requests to a configured pull_allow_list of hostnames. The allow-list check can be bypassed in at least two ways, allowing an unauthenticated attacker to cause the Lookyloo web server to issue HTTP requests to arbitrary internal or loopback hosts that the allow-list was meant to block.\n\nFirst, the check compared urlsplit(root_url).hostname against the allow-list. Because urlsplit treats the text after the last '@' as the host while the underlying HTTP client (requests/urllib3) terminates the authority component at a backslash, a URL of the form http://INTERNAL:PORT\\@ALLOWED/ passes the hostname comparison but causes the actual HEAD/GET requests to be sent to INTERNAL:PORT. Second, the pull_capture_uuid parameter was used unsanitised to build URLs via urljoin; a value such as //INTERNAL:PORT/x is preserved as a network-path reference, so the status and export GET requests are directed to an attacker-chosen host and path regardless of the allow-listed domain.\n\nPreconditions: pull_allow_list is non-empty (the default configuration ships a placeholder entry); the attacker knows at least one allowed hostname; for the second variant the allowed host must respond to HEAD / with a success status. No authentication is required.\n\nSecurity impact: unauthenticated Server-Side Request Forgery from the Lookyloo server to internal and loopback addresses. GET redirects are followed, so an attacker-controlled server can redirect to arbitrary internal URLs. If the targeted internal service returns a Lookyloo-format export, it is imported as a new capture readable by the attacker. Error text and response timing can be used to probe whether internal ports are open, closed, or unresolvable.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 6.9,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-436",
+          "CWE-918"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:11.200",
+        "references": [
+          "https://github.com/Lookyloo/lookyloo/commit/c5c964ab6e392d8612f42728edf936b247c2c7e3"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159278",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:11.407",
+      "updated_at": "2026-12-24T09:18:11.407",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "27f6e2c5d5c2a3649af9b4e9e2ad60dbf3994c39d22c6f86ab6a888aa18947c7",
+      "data": {
+        "title": "CVE-2026-159278",
+        "description": "PlaywrightCapture, a browser-based capture library used by Lookyloo, contains an improper access control vulnerability in its route interception logic. The library uses Playwright route handlers to block access to local files (file:// URLs) and local network resources during page capture. However, these route handlers were registered on individual pages via page.route() rather than on the browser context via page.context.route(). When a submitted HTML document opens a new window (e.g., via window.open()), the new window is a separate page that does not inherit the page-level route interception, allowing it to access local files such as /etc/passwd or configuration files containing credentials (e.g., config/generic.json with admin passwords in plain text). The captured content, including the file contents, is recorded in the HAR archive and made available for download by the submitting user via the export endpoint. This affects Lookyloo deployments that accept anonymous document submissions, as the vulnerability requires no authentication to exploit. The same bypass also allows new windows to reach web services on the internal network.",
+        "status": "known",
+        "severity": "critical",
+        "cvss": 9.2,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-552",
+          "CWE-862"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:11.407",
+        "references": [
+          "https://github.com/Lookyloo/PlaywrightCapture/commit/828c87b8367f84bb515d6c5615dca79be4313e10"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159301",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:11.527",
+      "updated_at": "2026-12-24T09:18:11.667",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "f61f79e734d5ed66771ebb1933516b657c0b043d6b75e6ae86277ee080589d7a",
+      "data": {
+        "title": "CVE-2026-159301",
+        "description": "Missing Authorization vulnerability in WPFactory Helpdesk Support Ticket System for WooCommerce support-ticket-system-for-woocommerce allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Helpdesk Support Ticket System for WooCommerce: from n/a before 4.1.3.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-862"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:11.667",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/support-ticket-system-for-woocommerce/vulnerability/wordpress-helpdesk-support-ticket-system-for-woocommerce-plugin-4-1-3-broken-access-control-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159302",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:11.700",
+      "updated_at": "2026-12-24T09:18:11.843",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "cc39db85e4b28d7e6efa3f1cb91950e51fff93c5afa5fca964a08cdd4920df8d",
+      "data": {
+        "title": "CVE-2026-159302",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Stiofan BlockStrap Page Builder - Bootstrap Blocks blockstrap-page-builder-blocks allows Code Injection.This issue affects BlockStrap Page Builder - Bootstrap Blocks: from n/a before 0.1.68.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:11.843",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/blockstrap-page-builder-blocks/vulnerability/wordpress-blockstrap-page-builder-bootstrap-blocks-plugin-0-1-68-content-injection-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159304",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:11.877",
+      "updated_at": "2026-12-24T09:18:12.017",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "59136d91cc4924c30345bb161bee73161fc1623446a28b04a056ea4dae53cb67",
+      "data": {
+        "title": "CVE-2026-159304",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Xpro Xpro Elementor Addons xpro-elementor-addons allows Code Injection.This issue affects Xpro Elementor Addons: from n/a before 1.7.13.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:12.017",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/xpro-elementor-addons/vulnerability/wordpress-xpro-elementor-addons-plugin-1-7-13-content-injection-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159306",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:12.050",
+      "updated_at": "2026-12-24T09:18:12.190",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "0cf3f9703016a4a8f4214dd9797e8a69f4acaeaa4a6d6dec288670bc0d61ff05",
+      "data": {
+        "title": "CVE-2026-159306",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in BerqWP BerqWP searchpro allows Stored XSS.This issue affects BerqWP: from n/a before 5.0.8.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 6.5,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-79"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:12.190",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/searchpro/vulnerability/wordpress-berqwp-plugin-5-0-8-cross-site-scripting-xss-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159308",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T09:18:12.223",
+      "updated_at": "2026-12-24T09:18:12.370",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "fd3088f134b3e7353764f66ad9df5a0de761ef89cedc01c0354ae77c512864f0",
+      "data": {
+        "title": "CVE-2026-159308",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Etoile Web Design Incorporated Five Star Restaurant Reservations restaurant-reservations allows Code Injection.This issue affects Five Star Restaurant Reservations: from n/a before 2.11.0.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:12.370",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/restaurant-reservations/vulnerability/wordpress-five-star-restaurant-reservations-plugin-2-11-0-content-injection-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159327",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-24T10:17:21.233",
+      "updated_at": "2026-12-24T10:17:21.233",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "5d109f513d2a1370b3da6eef28d0c91bbb353bd09f665449ccb720ed49725fe2",
+      "data": {
+        "title": "CVE-2026-159327",
+        "description": "The pandora malware analysis framework's TAR extraction worker in pandora/workers/extractor.py records extracted file paths using the raw tarinfo.name from archive entries rather than the sanitized path produced by Python's tarfile data filter. Although the actual extraction call correctly applies filter='data' to safely extract archive members, the subsequent path computation used to track extracted files (dest_dir / tarinfo.name) relies on the untrusted, unsanitized name from the archive. A maliciously crafted TAR archive containing entries with path traversal sequences (such as ../) or absolute paths could cause the framework to record file paths that resolve outside the intended extraction directory. Depending on how the extracted file paths are used in subsequent analysis steps, this could lead to incorrect file tracking, unintended file access, or information disclosure.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.8,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-22"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T10:17:21.233",
+        "references": [
+          "https://github.com/pandora-analysis/pandora/commit/5168eab9f2789a98b7c7a2c688318584505026e9"
         ]
       }
     },
@@ -471185,6 +472857,31 @@
           "https://git.kernel.org/stable/c/8929a565d0b72545053a2e36bcea035efd21f5c9",
           "https://git.kernel.org/stable/c/9eed72e9534b10a6d9f8f5146feff3db53aebdba"
         ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-89996",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-09-16T11:17:10.810",
+      "updated_at": "2026-12-24T09:18:12.430",
+      "collected_at": "2026-12-24T12:00:56.594Z",
+      "content_hash": "e23c2ea067a8623486ef0b47d7d1b3c8eab70ea74c66b16595375843b6c196d0",
+      "data": {
+        "title": "CVE-2026-89996",
+        "description": "Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority.",
+        "status": "rejected",
+        "severity": "unknown",
+        "cvss": null,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2026-12-24T09:18:12.430",
+        "references": []
       }
     },
     {
