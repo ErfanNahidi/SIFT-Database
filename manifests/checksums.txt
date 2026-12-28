@@ -1,2 +1,2 @@
-486cf6c90f0a18919c72ceb3e09f5a7b677a4546c52e8d91264549a03746a6a6  snapshots/latest.json
-110751eda4e93d835a282133ae01f6b6fb03bf79fd8e7b2f2b0d2ad9e41bf9b6  deltas/update-26.json
+9a936aca8f20736687b28ccbd137a4cf5108d48eb6ce187a79dbb28ebab7c03b  snapshots/latest.json
+5d2c34c236dc6573388056b67981afd65e38f9dfcf545e849b3469f8b1df49e3  deltas/update-27.json
