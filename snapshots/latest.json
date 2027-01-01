@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "dataset_version": 38,
-  "generated_at": "2027-01-01T07:30:41Z",
+  "dataset_version": 39,
+  "generated_at": "2027-01-01T16:53:46Z",
   "records": [
     {
       "schema_version": "1.0",
@@ -74521,6 +74521,93 @@
         "references": [
           "https://lists.apache.org/thread.html/dmhpq4bh2lkg5qv3hs5pzxtfnpvwg5k8",
           "http://www.openwall.com/lists/oss-security/2026/12/18/5"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-111857",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T07:18:04.900",
+      "updated_at": "2027-01-01T07:18:04.900",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "4dd1019cd8e49c4c41952d52336528294c155904493f1253e87f6bfdf139dc62",
+      "data": {
+        "title": "CVE-2026-111857",
+        "description": "A stack-based buffer overflow in message_guid_decode in Cyrus IMAP 3.0.0 through 3.12.4 allows an authenticated remote user to cause a denial of service (httpd worker crash) or possibly execute arbitrary code via a JMAP blob download request whose blob id contains an overlong GUID, because the GUID text was decoded into a fixed-size buffer before its length was checked.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.1,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-121"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T07:18:04.900",
+        "references": [
+          "https://www.cyrusimap.org/imap/download/release-notes/3.12/x/3.12.5.html"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-111859",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T07:18:07.623",
+      "updated_at": "2027-01-01T07:18:07.623",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "35022a49cdb643bfa41fa093689be24fd39cf339eeff2a65fed99a9bd0cc90cd",
+      "data": {
+        "title": "CVE-2026-111859",
+        "description": "The JMAP Mailbox/set shareWith handler in Cyrus IMAP 3.2.0 through 3.12.4 allows an authenticated remote user with whom a mailbox has been shared to change the permissions on that mailbox, including granting themselves or other users additional access, because administrative rights on the mailbox were not required.",
+        "status": "known",
+        "severity": "low",
+        "cvss": 3.5,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-863"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T07:18:07.623",
+        "references": [
+          "https://www.cyrusimap.org/imap/download/release-notes/3.12/x/3.12.5.html"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-111860",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T07:18:07.923",
+      "updated_at": "2027-01-01T07:18:07.923",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "4506fab263e7d8507c4b077f9d510fac820c429d18b8d7034c394b9752cdfdb9",
+      "data": {
+        "title": "CVE-2026-111860",
+        "description": "Directory traversal in the Sieve script storage of Cyrus IMAP 3.6.0 through 3.12.4 allows an authenticated remote user to write, replace, or delete a file outside the designated Sieve script directory, including another user's active script, via a message appended to the special #sieve mailbox whose Subject header contains path separators or traversal components, because the script name derived from that header was not validated before being used to build a filesystem path.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 4.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-24"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T07:18:07.923",
+        "references": [
+          "https://www.cyrusimap.org/imap/download/release-notes/3.12/x/3.12.5.html"
         ]
       }
     },
@@ -297211,6 +297298,35 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-138584",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T07:18:08.270",
+      "updated_at": "2027-01-01T07:18:08.270",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "d99f9f7bf986eca0b834acfe5cea3810263de466c2646b9a4d4d14fc382f0699",
+      "data": {
+        "title": "CVE-2026-138584",
+        "description": "Pexip Infinity before 42.2 is affected by improper input validation that allows a remote attacker to cause a denial of service of a Pexip Infinity Conferencing Node through excessive resource consumption.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 8.6,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-407"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T07:18:08.270",
+        "references": [
+          "https://docs.pexip.com/admin/security_bulletins.htm"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-138587",
       "record_type": "vulnerability",
       "source_ids": [
@@ -326144,6 +326260,35 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-143988",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T11:17:38.100",
+      "updated_at": "2027-01-01T11:17:39.757",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "04190e4913fbf150cd4c84e0b08438b87b43bc27d55b4836e44b2a4e94ebc86b",
+      "data": {
+        "title": "CVE-2026-143988",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in DAEXT Autolinks Manager daext-autolinks-manager allows Stored XSS.This issue affects Autolinks Manager: from n/a before 1.10.17.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.1,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-79"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T11:17:39.757",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/daext-autolinks-manager/vulnerability/wordpress-autolinks-manager-plugin-1-10-17-cross-site-scripting-xss-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-144019",
       "record_type": "vulnerability",
       "source_ids": [
@@ -326286,6 +326431,35 @@
         "affected_versions_checked_for_updated_at": "2026-12-31T08:19:12.230",
         "references": [
           "https://patchstack.com/database/wordpress/plugin/gutena-forms/vulnerability/wordpress-gutena-forms-contact-form-survey-form-feedback-form-booking-form-and-custom-form-builder-plugin-2-4-0-cross-site-scripting-xss-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-144109",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T11:17:39.843",
+      "updated_at": "2027-01-01T11:17:40.073",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "cddb73fa5fbc7b5f5ea2fe066cc79aa101b00354e0f75906d795894fff2cbc07",
+      "data": {
+        "title": "CVE-2026-144109",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in tacticais Payment gateway via Teya SecurePay for WooCommerce payment-gateway-via-borgun-for-woocommerce allows Stored XSS.This issue affects Payment gateway via Teya SecurePay for WooCommerce: from n/a before 1.3.44.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.1,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-79"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T11:17:40.073",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/payment-gateway-via-borgun-for-woocommerce/vulnerability/wordpress-payment-gateway-via-teya-securepay-for-woocommerce-plugin-1-3-44-cross-site-scripting-xss-vulnerability?_s_id=cve"
         ]
       }
     },
@@ -373166,6 +373340,38 @@
         "references": [
           "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
           "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-149279",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2026-12-10T10:17:32.490",
+      "updated_at": "2027-01-01T06:17:31.247",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "ad1255cb5a15839c57ca3cd98d7edb5556d9bce530ef54335ab22358155323ee",
+      "data": {
+        "title": "CVE-2026-149279",
+        "description": "The URI of every registered resource template in the Quarkus MCP server (io.quarkiverse.mcp:quarkus-mcp-server-core) is compiled into a regular expression in which each template variable becomes an unanchored ([^/]+) capture group and the surrounding literals are spliced in verbatim. When a client sends a resources/read request, the requested URI is matched against each template in turn.\n\nFor a template whose variables are separated by a literal other than /, such as file:///{a}-{b}-{c}-{d}-{e}, the resulting pattern allows every variable to end at any occurrence of the separator. A long URI that ultimately does not match forces the regex engine to try all of those splits, which grows polynomially with the length of the URI. A few hundred characters are enough to occupy a thread for seconds, so a single resources/read request can stall the server, and repeated requests can keep event-loop threads blocked indefinitely (denial of service).\n\nThe vulnerable code has been present since resource templates were introduced and ships in every release from 1.0.0.Alpha3 onwards. Exposure requires that the application declare at least one resource template with two or more variables separated by a literal other than / (the separator must also be able to occur inside a variable value), and that the attacker can reach the MCP server over a network transport (streamable HTTP or SSE) without prior authentication. Applications exposing the server only over stdio, or behind authentication, are not directly exposed.",
+        "status": "under_investigation",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-1333"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T06:17:31.247",
+        "references": [
+          "https://access.redhat.com/security/cve/CVE-2026-149279",
+          "https://access.redhat.com/security/cve/CVE-2026-157949",
+          "https://access.redhat.com/security/cve/CVE-2026-157950",
+          "https://bugzilla.redhat.com/show_bug.cgi?id=2596081"
         ]
       }
     },
@@ -489651,6 +489857,35 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-156884",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T07:18:08.633",
+      "updated_at": "2027-01-01T07:18:08.633",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "241e2bf1886043f4086a3abd8101e5b6adf8a22e3908853199049fe8144e30a3",
+      "data": {
+        "title": "CVE-2026-156884",
+        "description": "Pexip Infinity before 41.3, plus 42.0 and 42.1, is affected by improper input validation that allows a remote attacker to trigger an abort or execute code remotely as an unprivileged user on a Pexip Infinity Conferencing Node.",
+        "status": "known",
+        "severity": "critical",
+        "cvss": 9.8,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-787"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T07:18:08.633",
+        "references": [
+          "https://docs.pexip.com/admin/security_bulletins.htm"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-156892",
       "record_type": "vulnerability",
       "source_ids": [
@@ -516016,9 +516251,9 @@
         "nvd"
       ],
       "published_at": "2026-12-23T00:19:02.760",
-      "updated_at": "2026-12-23T14:19:34.717",
-      "collected_at": "2026-12-23T15:00:56.683Z",
-      "content_hash": "df3bdd473fbadb6e089fdef6c35ae404f45e5372d48312220d0c25f0e5308d2d",
+      "updated_at": "2027-01-01T06:17:31.470",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "d2006fd777718f75dac186807a77d29b58ac2eada301b6ca00bccf400fce27b1",
       "data": {
         "title": "CVE-2026-157949",
         "description": "The Model Context Protocol (MCP) server in Quarkus allows the server to request information from clients. A flaw in how the server tracks these requests allows one client to answer a request intended for another client. By sending a specially crafted message with a predicted ID, an attacker can trick the server into using malicious data instead of the real client's response.",
@@ -516031,9 +516266,11 @@
           "CWE-346"
         ],
         "affected_versions": [],
-        "affected_versions_checked_for_updated_at": "2026-12-23T14:19:34.717",
+        "affected_versions_checked_for_updated_at": "2027-01-01T06:17:31.470",
         "references": [
+          "https://access.redhat.com/security/cve/CVE-2026-149279",
           "https://access.redhat.com/security/cve/CVE-2026-157949",
+          "https://access.redhat.com/security/cve/CVE-2026-157950",
           "https://bugzilla.redhat.com/show_bug.cgi?id=2605085"
         ]
       }
@@ -516046,9 +516283,9 @@
         "nvd"
       ],
       "published_at": "2026-12-24T15:18:06.620",
-      "updated_at": "2026-12-28T17:24:36.777",
-      "collected_at": "2026-12-28T18:00:37.138Z",
-      "content_hash": "4d09a85acacc0fb34d24b2ae1e7a0eb30bbd3f68804d89e85973b31e099d0fde",
+      "updated_at": "2027-01-01T06:17:31.640",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "e05467419cd1465fbe461a3698482cf5c076d0221829d32d7a580a1c77f89da2",
       "data": {
         "title": "CVE-2026-157950",
         "description": "A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension. The issue occurs because transient notification connections use predictable sequential identifiers and lack proper ownership validation. An authenticated attacker can exploit this to intercept, modify, or terminate notification streams belonging to other users.",
@@ -516061,8 +516298,10 @@
           "CWE-340"
         ],
         "affected_versions": [],
-        "affected_versions_checked_for_updated_at": "2026-12-28T17:24:36.777",
+        "affected_versions_checked_for_updated_at": "2027-01-01T06:17:31.640",
         "references": [
+          "https://access.redhat.com/security/cve/CVE-2026-149279",
+          "https://access.redhat.com/security/cve/CVE-2026-157949",
           "https://access.redhat.com/security/cve/CVE-2026-157950",
           "https://bugzilla.redhat.com/show_bug.cgi?id=2605087"
         ]
@@ -522714,12 +522953,12 @@
         "nvd"
       ],
       "published_at": "2026-12-23T08:20:09.120",
-      "updated_at": "2026-12-28T15:44:20.013",
-      "collected_at": "2026-12-28T18:00:37.138Z",
-      "content_hash": "fd16c0b01997ed3206956fcb99370b26fa7f5eba29842873b2642b1cd7e91ae7",
+      "updated_at": "2027-01-01T07:18:08.957",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "7578a5cdaf7ad5c08394d475728e3ae4d7b4fcc55e22f888e431020017767fbf",
       "data": {
         "title": "CVE-2026-158572",
-        "description": "In HAProxy before 3.5.2, when an error is reported on a frontend QUIC connection that is still waiting in the accept queue of a multi-threaded listener, a process crash occurs when HAProxy tries to create the multiplexer for a connection that has no session yet, which dereferences a NULL pointer. A remote client can trigger this by closing its connection right at the end of the handshake. With default settings the race has only been reproduced locally; with allow-0rtt and without per-connection sockets it was also reproduced over a network. This causes a denial of service. It affects HAProxy 3.0 before 3.0.34, 3.2 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11 and 3.5 before 3.5.2.",
+        "description": "In HAProxy before 3.5.2, when an error is reported on a frontend QUIC connection that is still waiting in the accept queue of a multi-threaded listener, a process crash occurs when HAProxy tries to create the multiplexer for a connection that has no session yet, which dereferences a NULL pointer. A remote client can trigger this by closing its connection right at the end of the handshake. With default settings the race has only been reproduced locally; with allow-0rtt and without per-connection sockets it was also reproduced over a network. This causes a denial of service. It affects HAProxy 3.0 before 3.0.35, 3.2 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11 and 3.5 before 3.5.2.",
         "status": "known",
         "severity": "medium",
         "cvss": 5.9,
@@ -522853,9 +523092,10 @@
             "version": "3.6"
           }
         ],
-        "affected_versions_checked_for_updated_at": "2026-12-28T15:44:20.013",
+        "affected_versions_checked_for_updated_at": "2027-01-01T07:18:08.957",
         "references": [
-          "https://github.com/haproxy/haproxy/commit/b40de1becb6a4be391bf9c03cdb1c890ee6b0280"
+          "https://github.com/haproxy/haproxy/commit/b40de1becb6a4be391bf9c03cdb1c890ee6b0280",
+          "https://www.haproxy.com/blog/december-2026-cve-security-bulletin-2"
         ]
       }
     },
@@ -522867,12 +523107,12 @@
         "nvd"
       ],
       "published_at": "2026-12-23T08:20:09.307",
-      "updated_at": "2026-12-28T17:24:39.130",
-      "collected_at": "2026-12-28T18:00:37.138Z",
-      "content_hash": "af753a03b6f4be09be004add38b0c5e81ce9d9220fd6f7aec89dd6677458be47",
+      "updated_at": "2027-01-01T07:18:09.487",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "b9e6e51ec7f4c6a60543ffbdabbe61894334e860a1bc3e9e6e5486917263e93d",
       "data": {
         "title": "CVE-2026-158573",
-        "description": "In HAProxy before 3.5.2, when the idle timeout of a QUIC connection expires while the multiplexer still holds the connection, a process crash can occur when the idle timer task is released but the ACK timer stays set. If an ACK frame is built afterwards, for example during retransmission or probing, HAProxy dereferences the idle timer task pointer, which is now NULL, and the process crashes. A remote client can trigger this under specific timing conditions, causing a denial of service. It affects HAProxy 2.8 before 2.8.35, 3.0 before 3.0.34, 3.2 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11 and 3.5 before 3.5.2.",
+        "description": "In HAProxy before 3.5.2, when the idle timeout of a QUIC connection expires while the multiplexer still holds the connection, a process crash can occur when the idle timer task is released but the ACK timer stays set. If an ACK frame is built afterwards, for example during retransmission or probing, HAProxy dereferences the idle timer task pointer, which is now NULL, and the process crashes. A remote client can trigger this under specific timing conditions, causing a denial of service. It affects HAProxy 2.8 before 2.8.35, 3.0 before 3.0.35, 3.2 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11 and 3.5 before 3.5.2.",
         "status": "known",
         "severity": "medium",
         "cvss": 5.9,
@@ -523024,9 +523264,10 @@
             "version": "3.6"
           }
         ],
-        "affected_versions_checked_for_updated_at": "2026-12-28T17:24:39.130",
+        "affected_versions_checked_for_updated_at": "2027-01-01T07:18:09.487",
         "references": [
-          "https://github.com/haproxy/haproxy/commit/f8a4399bcd1fdff6b401d72ff8b6854f480aa289"
+          "https://github.com/haproxy/haproxy/commit/f8a4399bcd1fdff6b401d72ff8b6854f480aa289",
+          "https://www.haproxy.com/blog/december-2026-cve-security-bulletin-2"
         ]
       }
     },
@@ -523038,12 +523279,12 @@
         "nvd"
       ],
       "published_at": "2026-12-23T08:20:09.473",
-      "updated_at": "2026-12-28T15:45:09.407",
-      "collected_at": "2026-12-28T18:00:37.138Z",
-      "content_hash": "184d87ad9b93d72c863d1e955f2a303fab48f381f6a1e0da985ea691c8773365",
+      "updated_at": "2027-01-01T07:18:09.843",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "643136b04d7c194afb4f02e1d8c34d06375d9a89dbe7adfe35c7f466e86e9791",
       "data": {
         "title": "CVE-2026-158614",
-        "description": "In HAProxy before 3.5.2, a QUIC listener can record the version negotiated by the client before the Initial TLS context for that version is allocated. A crash can occur: if the handshake is then aborted, for example because the client's initial_source_connection_id does not match, Initial packets received before the connection is released are processed with a NULL TLS context, which crashes the process. A remote, unauthenticated client can trigger this by winning a timing race, causing a denial of service. It affects HAProxy 2.8 before 2.8.35, 3.0 before 3.0.34, 3.2 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11 and 3.5 before 3.5.2.",
+        "description": "In HAProxy before 3.5.2, a QUIC listener can record the version negotiated by the client before the Initial TLS context for that version is allocated. A crash can occur: if the handshake is then aborted, for example because the client's initial_source_connection_id does not match, Initial packets received before the connection is released are processed with a NULL TLS context, which crashes the process. A remote, unauthenticated client can trigger this by winning a timing race, causing a denial of service. It affects HAProxy 2.8 before 2.8.35, 3.0 before 3.0.35, 3.2 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11 and 3.5 before 3.5.2.",
         "status": "known",
         "severity": "medium",
         "cvss": 5.9,
@@ -523195,9 +523436,40 @@
             "version": "3.6"
           }
         ],
-        "affected_versions_checked_for_updated_at": "2026-12-28T15:45:09.407",
+        "affected_versions_checked_for_updated_at": "2027-01-01T07:18:09.843",
         "references": [
-          "https://github.com/haproxy/haproxy/commit/a0799275a26691a792950f46f7898a51beea17cf"
+          "https://github.com/haproxy/haproxy/commit/a0799275a26691a792950f46f7898a51beea17cf",
+          "https://www.haproxy.com/blog/december-2026-cve-security-bulletin-2"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-158615",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T07:18:10.160",
+      "updated_at": "2027-01-01T07:18:10.160",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "0bd8e528a2dc5f2db4670ff757bf375f79a552ccfbcf6dab97a39cf187653ac5",
+      "data": {
+        "title": "CVE-2026-158615",
+        "description": "In HAProxy 3.2.5 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11, and 3.5 before 3.5.2, when data is fast-forwarded (zero-copy forwarding) on an HTTP/2 connection, a pending RST_STREAM frame can be emitted at an incorrect point, causing a one-byte out-of-bounds write that corrupts a list pointer in adjacent memory. The malicious payload must come from a backend server, so exploitation requires an attacker who controls both a client and a server that HAProxy forwards to. In most cases the result is a crash of the HAProxy process (denial of service). On an otherwise idle system, it can allow reading process memory, including TLS secrets; this was demonstrated on ARM64. The issue does not allow arbitrary code execution but can expose memory/secrets.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.4,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-787"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T07:18:10.160",
+        "references": [
+          "https://github.com/haproxy/haproxy/commit/e011b89ec1c011bc020377fbf9f27019003b16cc",
+          "https://www.haproxy.com/blog/december-2026-cve-security-bulletin-2"
         ]
       }
     },
@@ -530980,6 +531252,35 @@
         "affected_versions_checked_for_updated_at": "2026-12-31T10:18:04.833",
         "references": [
           "https://patchstack.com/database/wordpress/plugin/quick-paypal-payments/vulnerability/wordpress-quick-paypal-payments-plugin-6-1-1-php-object-injection-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159093",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T11:17:40.130",
+      "updated_at": "2027-01-01T11:17:40.323",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "2309f8a2c4e500acd288fd81152ea3696a27a6c8111fe7563f383e18b0fd7ea9",
+      "data": {
+        "title": "CVE-2026-159093",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in YayCommerce YayExtra yayextra allows Stored XSS.This issue affects YayExtra: from n/a before 2.2.0.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.1,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-79"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T11:17:40.323",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/yayextra/vulnerability/wordpress-yayextra-plugin-2-2-0-cross-site-scripting-xss-vulnerability?_s_id=cve"
         ]
       }
     },
@@ -544912,6 +545213,35 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-159832",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T11:17:40.403",
+      "updated_at": "2027-01-01T11:17:40.610",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "8c72410603d58cb42b7a8837eb0bd3d1c0f240c5d7a142a2f50462be297f9fb4",
+      "data": {
+        "title": "CVE-2026-159832",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Smart Widgets Better Post & Filter Widgets for Elementor better-post-filter-widgets-for-elementor allows Reflected XSS.This issue affects Better Post & Filter Widgets for Elementor: from n/a before 1.9.6.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.1,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-79"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T11:17:40.610",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/better-post-filter-widgets-for-elementor/vulnerability/wordpress-better-post-filter-widgets-for-elementor-plugin-1-9-6-cross-site-scripting-xss-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-159834",
       "record_type": "vulnerability",
       "source_ids": [
@@ -545637,6 +545967,35 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-159883",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T11:17:40.683",
+      "updated_at": "2027-01-01T11:17:41.040",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "cda3aa251c510e4de04762303270bc8f14b913f6d29e5725835b4e6cb528a2e1",
+      "data": {
+        "title": "CVE-2026-159883",
+        "description": "Allocation of Resources Without Limits or Throttling vulnerability in Magepeople inc. Booking and Rental Manager booking-and-rental-manager-for-woocommerce allows HTTP DoS.This issue affects Booking and Rental Manager: from n/a before 2.8.13.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.5,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-770"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T11:17:41.040",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/booking-and-rental-manager-for-woocommerce/vulnerability/wordpress-booking-and-rental-manager-plugin-2-8-13-denial-of-service-attack-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-159884",
       "record_type": "vulnerability",
       "source_ids": [
@@ -545661,6 +546020,35 @@
         "affected_versions_checked_for_updated_at": "2026-12-29T13:18:08.987",
         "references": [
           "https://patchstack.com/database/wordpress/plugin/mage-eventpress/vulnerability/wordpress-wpevently-plugin-5-7-21-cross-site-scripting-xss-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159885",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T11:17:41.177",
+      "updated_at": "2027-01-01T11:17:41.580",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "73eaa40f406b934c2ff9b30b2b99c86e73d6d47409eb2daa17b182bc0be9b1e1",
+      "data": {
+        "title": "CVE-2026-159885",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Magepeople inc. WpTravelly tour-booking-manager allows Stored XSS.This issue affects WpTravelly: from n/a before 2.3.25.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.1,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-79"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T11:17:41.580",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/tour-booking-manager/vulnerability/wordpress-wptravelly-plugin-2-3-25-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
         ]
       }
     },
@@ -546154,6 +546542,35 @@
         "affected_versions_checked_for_updated_at": "2026-12-29T17:19:18.670",
         "references": [
           "https://patchstack.com/database/wordpress/plugin/wedocs/vulnerability/wordpress-wedocs-plugin-2-6-7-broken-access-control-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159922",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T11:17:41.710",
+      "updated_at": "2027-01-01T11:17:42.090",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "835d9f9a991021e0137b3db62f986347ee7267524a6a98cfe35925463747d294",
+      "data": {
+        "title": "CVE-2026-159922",
+        "description": "Allocation of Resources Without Limits or Throttling vulnerability in POSIMYTH Innovations Nexter Blocks the-plus-addons-for-block-editor allows HTTP DoS.This issue affects Nexter Blocks: from n/a before 5.0.20.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.5,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-770"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T11:17:42.090",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/the-plus-addons-for-block-editor/vulnerability/wordpress-nexter-blocks-plugin-5-0-20-denial-of-service-attack-vulnerability?_s_id=cve"
         ]
       }
     },
@@ -546710,6 +547127,122 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-159974",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T11:17:42.233",
+      "updated_at": "2027-01-01T11:17:42.633",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "64b44886a86a866ceaed4ef47e6af3c2e34a4fffde2bf6ffd3189f694f837e39",
+      "data": {
+        "title": "CVE-2026-159974",
+        "description": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WPFunnels Team WPFunnels wpfunnels allows Path Traversal.This issue affects WPFunnels: from n/a before 3.13.16.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.7,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-22"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T11:17:42.633",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/wpfunnels/vulnerability/wordpress-wpfunnels-plugin-3-13-16-arbitrary-file-deletion-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159977",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T11:17:42.773",
+      "updated_at": "2027-01-01T11:17:43.073",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "d068a9443fb18a840430f2fd6d9033a8a8ecfdaa732335ed3b6a1603d2307f16",
+      "data": {
+        "title": "CVE-2026-159977",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Techsupport ECPay Ecommerce for WooCommerce ecpay-ecommerce-for-woocommerce allows Stored XSS.This issue affects ECPay Ecommerce for WooCommerce: from n/a before 1.1.2612280.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.1,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-79"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T11:17:43.073",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/ecpay-ecommerce-for-woocommerce/vulnerability/wordpress-ecpay-ecommerce-for-woocommerce-plugin-1-1-2612280-cross-site-scripting-xss-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159978",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T11:17:43.117",
+      "updated_at": "2027-01-01T11:17:43.323",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "d2c27a908580b977fec8062ae1b81bc7ffab7d36a22f7d5da49345592d2a1449",
+      "data": {
+        "title": "CVE-2026-159978",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Kodezen LLC Academy LMS academy allows Stored XSS.This issue affects Academy LMS: from n/a before 4.4.0.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 6.5,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-79"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T11:17:43.323",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/academy/vulnerability/wordpress-academy-lms-plugin-4-4-0-cross-site-scripting-xss-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159979",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T11:17:43.367",
+      "updated_at": "2027-01-01T11:17:43.543",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "7bd748d9f2d9076e12ed37f10fb138dea70d8f29368bfc21a09aa877d3beb86a",
+      "data": {
+        "title": "CVE-2026-159979",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in miniOrange WordPress Social Login and Register miniorange-login-openid allows Reflected XSS.This issue affects WordPress Social Login and Register: from n/a before 7.9.5.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 7.1,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-79"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T11:17:43.543",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/miniorange-login-openid/vulnerability/wordpress-wordpress-social-login-and-register-plugin-7-9-5-cross-site-scripting-xss-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-159980",
       "record_type": "vulnerability",
       "source_ids": [
@@ -546797,6 +547330,35 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-159985",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T11:17:43.577",
+      "updated_at": "2027-01-01T11:17:43.787",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "b3b8036eb9758653428899f9e65687b0ac340fc60a9d88f6a657cc80e5f873b2",
+      "data": {
+        "title": "CVE-2026-159985",
+        "description": "Improper Control of Generation of Code ('Code Injection') vulnerability in POSIMYTH Innovations WDesignkit wdesignkit allows Remote Code Inclusion.This issue affects WDesignkit: from n/a before 2.9.1.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 8,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-94"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T11:17:43.787",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/wdesignkit/vulnerability/wordpress-wdesignkit-plugin-2-9-1-remote-code-execution-rce-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-159986",
       "record_type": "vulnerability",
       "source_ids": [
@@ -546826,6 +547388,35 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-159995",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T11:17:43.950",
+      "updated_at": "2027-01-01T11:17:44.370",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "1996f7357ff3df7eb761e5190755bb04113e29400668fd4acb24eaf74172e868",
+      "data": {
+        "title": "CVE-2026-159995",
+        "description": "Cross-Site Request Forgery (CSRF) vulnerability in Sublium Subscriptions for WooCommerce by Sublium sublium-subscriptions-for-woocommerce allows Cross Site Request Forgery.This issue affects Subscriptions for WooCommerce by Sublium: from n/a before 1.3.0.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 8.8,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-352"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T11:17:44.370",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/sublium-subscriptions-for-woocommerce/vulnerability/wordpress-subscriptions-for-woocommerce-by-sublium-plugin-1-3-0-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-159998",
       "record_type": "vulnerability",
       "source_ids": [
@@ -546850,6 +547441,35 @@
         "affected_versions_checked_for_updated_at": "2026-12-31T12:19:52.423",
         "references": [
           "https://patchstack.com/database/wordpress/plugin/ad-inserter/vulnerability/wordpress-ad-inserter-plugin-2-8-22-cross-site-scripting-xss-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-159999",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T11:17:44.500",
+      "updated_at": "2027-01-01T11:17:44.833",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "828925345d4168245df08a1827c906aeb0feebec40106eecc30c135c9c1a93a0",
+      "data": {
+        "title": "CVE-2026-159999",
+        "description": "Cross-Site Request Forgery (CSRF) vulnerability in Iqonic Design KiviCare kivicare-clinic-management-system allows Cross Site Request Forgery.This issue affects KiviCare: from n/a before 4.5.7.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 8.8,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-352"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T11:17:44.833",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/kivicare-clinic-management-system/vulnerability/wordpress-kivicare-plugin-4-5-7-cross-site-request-forgery-csrf-vulnerability-2?_s_id=cve"
         ]
       }
     },
@@ -547053,6 +547673,35 @@
         "affected_versions_checked_for_updated_at": "2026-12-31T19:18:23.057",
         "references": [
           "https://patchstack.com/database/wordpress/plugin/qi-blocks/vulnerability/wordpress-qi-blocks-plugin-1-5-9-cross-site-scripting-xss-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2026-160018",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T08:18:01.500",
+      "updated_at": "2027-01-01T08:18:01.700",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "8fd08cfb259debec871da1ea0bcc671b37b2328819211abb429dc35d8c340450",
+      "data": {
+        "title": "CVE-2026-160018",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Andrea Tarantini BP Profile Search bp-profile-search allows Code Injection.This issue affects BP Profile Search: from n/a before 6.2.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T08:18:01.700",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/bp-profile-search/vulnerability/wordpress-bp-profile-search-plugin-6-2-content-injection-vulnerability?_s_id=cve"
         ]
       }
     },
@@ -563410,7 +564059,7 @@
       ],
       "published_at": "2026-12-28T22:19:27.153",
       "updated_at": "2027-01-01T05:19:23.013",
-      "collected_at": "2027-01-01T06:00:37.541Z",
+      "collected_at": "2027-01-01T12:00:37.961Z",
       "content_hash": "d0eacb7e6e5e325b804a63d883842524a456d43005d72d7be757204d04f31c5d",
       "data": {
         "title": "CVE-2026-160777",
@@ -639396,6 +640045,36 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2026-61914",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T07:18:10.500",
+      "updated_at": "2027-01-01T07:18:10.500",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "e521841b0fc93e3b4d728816899be337cee6fc3ba084e96666774a9e527f6401",
+      "data": {
+        "title": "CVE-2026-61914",
+        "description": "An issue was discovered in Cyrus IMAP before 3.12.5. There is a CalendarEvent/set ACL bypass. An authenticated user with mayWriteOwn access on another user's calendar could patch owner-controlled fields (title, timing, location, etc.) on any event in that calendar, not only events the sharee organized.",
+        "status": "known",
+        "severity": "low",
+        "cvss": 3.1,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-863"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T07:18:10.500",
+        "references": [
+          "https://cyrusimap.org",
+          "https://www.cyrusimap.org/imap/download/release-notes/3.12/x/3.12.5.html"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2026-62245",
       "record_type": "vulnerability",
       "source_ids": [
@@ -707384,6 +708063,296 @@
     },
     {
       "schema_version": "1.0",
+      "record_id": "CVE-2027-1972",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T10:17:23.753",
+      "updated_at": "2027-01-01T10:17:23.753",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "8d41bf4eed9011b61f71d298aaf915765a268184d924f7933e80b8723762663b",
+      "data": {
+        "title": "CVE-2027-1972",
+        "description": "Postiz offers an MCP server that accepts the same API key as the public API and exposes the Postiz tools and the AI agent to MCP clients. The public API refuses an organization without a subscription, and the web interface makes the AI agent available on paid plans only. The MCP endpoints that sign in with an API key did not check for a subscription, so an organization without one could connect and call the agent, and each call ran the configured language model at the operator's expense. No credits were deducted. This is a missing authorization check in the MCP server.\n\nThis affects installations with Stripe billing configured, such as the hosted service. Installations without billing make every feature available and are not affected. Any registered user can make the requests, and self-registration is open unless DISABLE_REGISTRATION is set.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.4,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-862"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T10:17:23.753",
+        "references": [
+          "https://gadvisory.org/advisories/PSA-2026-5X12WR",
+          "https://github.com/gitroomhq/postiz-app",
+          "https://github.com/gitroomhq/postiz-app/commit/f8251805f7d85f6cd7d95392344b30e484368f10",
+          "https://github.com/gitroomhq/postiz-app/releases/tag/v2.27.0"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2027-1973",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T10:17:24.930",
+      "updated_at": "2027-01-01T10:17:24.930",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "720cb35f2bd8d787ec3799658a41016fd8087ce3f4eff8057a84496bfc4ced78",
+      "data": {
+        "title": "CVE-2027-1973",
+        "description": "Postiz offers an AI chat assistant. The library behind it validates the request body with a schema and keeps an error for every invalid array item. Postiz limited the size of the request body to 50 MB, but not the number of array items in it.\n\nA signed-in user with access to the AI assistant could send a request with a very large array. Validating it takes many times the size of the request in memory, and a request of about 50 MB can run the backend process out of memory and stop it.\n\nPostiz now refuses requests with too many array items before they are validated.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 6.5,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-770"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T10:17:24.930",
+        "references": [
+          "https://gadvisory.org/advisories/PSA-2026-2RCSAJ",
+          "https://github.com/gitroomhq/postiz-app/commit/417464a48d1b44e286d35df7c348a7da556eae8a",
+          "https://github.com/gitroomhq/postiz-app/releases/tag/v2.31.0"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2027-1974",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T10:17:25.097",
+      "updated_at": "2027-01-01T10:17:25.097",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "000a812d2096a1f259de243a07a818b2df4a9f5f777038b4c6a8685e63fef85c",
+      "data": {
+        "title": "CVE-2027-1974",
+        "description": "Postiz limits the number of webhooks an organization can have by its subscription plan. The backend checked that limit when a webhook was created, but not when a webhook was updated, and the update stored a new webhook when the identifier it named matched none of the organization's webhooks. A member could therefore create any number of webhooks through the API, also on plans that include none.\n\nThe new webhooks belonged to the member's own organization; no data of other organizations was involved. This affects installations with billing configured, such as the hosted service. Installations without billing do not limit webhooks and are not affected.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 4.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-862"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T10:17:25.097",
+        "references": [
+          "https://gadvisory.org/advisories/PSA-2026-4M3H8B",
+          "https://github.com/gitroomhq/postiz-app",
+          "https://github.com/gitroomhq/postiz-app/commit/7d7a83b9c3d5fe2c800072ca965e51fff962e61a",
+          "https://github.com/gitroomhq/postiz-app/releases/tag/v2.28.0"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2027-1975",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T10:17:25.280",
+      "updated_at": "2027-01-01T10:17:25.280",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "052a2f2fef1265c401875724106938016a4bd9edc01297c708af97dc386071a4",
+      "data": {
+        "title": "CVE-2027-1975",
+        "description": "Postiz can split a long post into a thread with the help of a language model. The request carries the post and the maximum length of each part. The backend did not check that the length was a number and placed it in the instructions given to the model, and the endpoint had no plan check. A signed-in user could therefore send text in place of the length, replace the instructions of the feature and receive the model's answer to a question of their own. Each request ran the configured language model at the operator's expense. This is a prompt injection flaw combined with a missing authorization check in the thread splitting component.\n\nThe model received only the text of the request, so no data of other users or organizations was exposed. The plan check matters on installations with Stripe billing configured, such as the hosted service; the unvalidated length affects every installation that has a language model configured. Any registered user can make the requests, and self-registration is open unless DISABLE_REGISTRATION is set.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.4,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-862"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T10:17:25.280",
+        "references": [
+          "https://gadvisory.org/advisories/PSA-2026-8N62Q9",
+          "https://github.com/gitroomhq/postiz-app",
+          "https://github.com/gitroomhq/postiz-app/commit/f8251805f7d85f6cd7d95392344b30e484368f10",
+          "https://github.com/gitroomhq/postiz-app/releases/tag/v2.27.0"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2027-1976",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T10:17:25.450",
+      "updated_at": "2027-01-01T10:17:25.450",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "29651bccc75d75e93ee1f9c6dc19e933631f8d521397f406c9d58e34dac446aa",
+      "data": {
+        "title": "CVE-2027-1976",
+        "description": "Postiz includes an AI assistant in the post editor and an AI agent, both offered on paid plans only. The backend checked the plan on the agent endpoint but not on the chat endpoint that serves the editor's assistant. A signed-in member of an organization without a subscription could send prompts to the chat endpoint directly and receive full completions, and each request ran the configured language model at the operator's expense. This is a missing authorization check in the AI chat component.\n\nThis affects installations with Stripe billing configured, such as the hosted service. Installations without billing make every feature available and are not affected. Any registered user can make the requests, and self-registration is open unless DISABLE_REGISTRATION is set.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.4,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-862"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T10:17:25.450",
+        "references": [
+          "https://gadvisory.org/advisories/PSA-2026-Q4TA71",
+          "https://github.com/gitroomhq/postiz-app",
+          "https://github.com/gitroomhq/postiz-app/commit/f8251805f7d85f6cd7d95392344b30e484368f10",
+          "https://github.com/gitroomhq/postiz-app/releases/tag/v2.27.0"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2027-1977",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T10:17:25.617",
+      "updated_at": "2027-01-01T10:17:25.617",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "551a000dd0b72ba896aca7e42bf4df07fcce3eed6cb2ca01d9928d98b8572aab",
+      "data": {
+        "title": "CVE-2027-1977",
+        "description": "The Postiz backend lists the origins whose pages may call it with the user's session cookie and read the responses. Besides the frontend, the list included the address configured as the main website. This is an overly permissive cross-origin policy.\n\nA script running on the main website, including one added through its content management system or loaded from one of its third-party vendors, could call the backend from the browser of a signed-in user and read the answers. It could read the organization's posts, channels and API key and make any change the user can make.\n\nOnly installations that set MAIN_URL to a website other than the frontend are affected, and the exposure depends on what can run script on that website. Installations that leave MAIN_URL unset are not affected.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 6.8,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-942"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T10:17:25.617",
+        "references": [
+          "https://gadvisory.org/advisories/PSA-2026-GJXEJ4",
+          "https://github.com/gitroomhq/postiz-app",
+          "https://github.com/gitroomhq/postiz-app/commit/7d7a83b9c3d5fe2c800072ca965e51fff962e61a",
+          "https://github.com/gitroomhq/postiz-app/releases/tag/v2.28.0"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2027-1978",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T10:17:25.790",
+      "updated_at": "2027-01-01T10:17:25.790",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "210112eb17fc0ad9698ce0396dddbe3b5d78a9965534bc498ba2f00a4de4c753",
+      "data": {
+        "title": "CVE-2027-1978",
+        "description": "Postiz connects a social channel by sending the user to the platform to approve access and then completing the connection when the platform returns them to Postiz. The step that completed the connection took the organization from the value stored when the link was created and did not check that the browser returning from the platform was the one that started the connection, or that anyone was signed in. This is a missing binding between the authorization request and the user's session.\n\nA registered user could start a connection, copy the platform's authorization link and send it to another person. When that person approved access with their own social account, the callback page completed the connection into the sender's organization. The sender could then publish to that account and read its analytics from Postiz. For most platforms the value that ties the callback to the request was six characters long.\n\nThe other person has to open the link and approve access on the platform; some platforms skip the approval screen for an application the person approved before. Any registered user can start a connection, and self-registration is open unless DISABLE_REGISTRATION is set.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 4.6,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-331",
+          "CWE-352"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T10:17:25.790",
+        "references": [
+          "https://gadvisory.org/advisories/PSA-2026-2HV5EX",
+          "https://github.com/gitroomhq/postiz-app",
+          "https://github.com/gitroomhq/postiz-app/commit/7d7a83b9c3d5fe2c800072ca965e51fff962e61a",
+          "https://github.com/gitroomhq/postiz-app/releases/tag/v2.28.0"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2027-1979",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T10:17:25.953",
+      "updated_at": "2027-01-01T10:17:25.953",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "bbb9a9ff93315bb3b1206eb1ccaee924de8a02bf3489d8911e304fffed39bbf9",
+      "data": {
+        "title": "CVE-2027-1979",
+        "description": "Postiz identifies a signed-in user by a session cookie. On installations served over HTTPS the cookie was marked to be sent on requests from any website, and the backend accepted form-encoded request bodies without checking where a request came from and without a request token. This is a cross-site request forgery flaw in the backend's session handling.\n\nA page on another website could therefore submit a form to the backend from the browser of a signed-in user. The browser attached the session cookie and the backend carried out the action as that user. The other website could not read the response, but actions that change state went through, including ones that send data elsewhere afterwards, such as registering a webhook.\n\nThe user has to open a page controlled by the attacker while signed in. Installations served over HTTPS, which is the normal setup and the hosted service, are affected.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 8.1,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-352"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T10:17:25.953",
+        "references": [
+          "https://gadvisory.org/advisories/PSA-2026-ZDWFVS",
+          "https://github.com/gitroomhq/postiz-app",
+          "https://github.com/gitroomhq/postiz-app/commit/f8251805f7d85f6cd7d95392344b30e484368f10",
+          "https://github.com/gitroomhq/postiz-app/releases/tag/v2.27.0"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2027-1980",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T10:17:26.120",
+      "updated_at": "2027-01-01T10:17:26.120",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "a98ee2aea217d29db63ff1d7a95d228ac62cfb5600919a0c855ded41b41803f9",
+      "data": {
+        "title": "CVE-2027-1980",
+        "description": "Postiz uploads large media files to Cloudflare R2 in parts. The browser asks the backend to start an upload, to sign each part and to complete or cancel the upload. The backend took the file name, the upload identifier and the part number of these requests as sent and did not check that they were present or that the file name was one it had issued.\n\nA request that left out the upload identifier reached the storage as an ordinary write or delete of the named file. A signed-in user could therefore obtain a signed address that wrote any content, of any type, to any file name in the media bucket, or have the backend delete any file in it. This is a missing input validation flaw in the media upload component.\n\nFile names are long random values, so an attacker needs to learn one first; they are part of the public address of every media file, which appears in post previews and published posts. Stored files could not be listed or read through this flaw. Any registered user can make the requests, and self-registration is open unless DISABLE_REGISTRATION is set.",
+        "status": "known",
+        "severity": "high",
+        "cvss": 8.1,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-20",
+          "CWE-639"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T10:17:26.120",
+        "references": [
+          "https://gadvisory.org/advisories/PSA-2026-G4ARYH",
+          "https://github.com/gitroomhq/postiz-app",
+          "https://github.com/gitroomhq/postiz-app/commit/7d7a83b9c3d5fe2c800072ca965e51fff962e61a",
+          "https://github.com/gitroomhq/postiz-app/commit/f8251805f7d85f6cd7d95392344b30e484368f10",
+          "https://github.com/gitroomhq/postiz-app/releases/tag/v2.28.0"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
       "record_id": "CVE-2027-20593",
       "record_type": "vulnerability",
       "source_ids": [
@@ -707873,6 +708842,238 @@
           "https://github.com/pyscada/PyScada/blob/v0.8.3/pyscada/hmi/views.py#L651-L658",
           "https://github.com/pyscada/PyScada/issues/223",
           "https://www.vulncheck.com/advisories/CVE-2027-26554"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2027-26665",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T08:18:01.777",
+      "updated_at": "2027-01-01T08:18:01.933",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "863f841f6cc9d4634d2b99db6d5f5732e2de233f46d81e29b50ec76a6f373985",
+      "data": {
+        "title": "CVE-2027-26665",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in bPlugins Stepped Content – Seamlessly organize your information into interactive steps stepped-content allows Stored XSS.This issue affects Stepped Content – Seamlessly organize your information into interactive steps: from n/a before 1.1.1.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 6.5,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-79"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T08:18:01.933",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/stepped-content/vulnerability/wordpress-stepped-content-seamlessly-organize-your-information-into-interactive-steps-plugin-1-1-1-cross-site-scripting-xss-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2027-26666",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T08:18:01.970",
+      "updated_at": "2027-01-01T08:18:02.117",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "028c0c8f9fc794e0a6bd5daf5d1353c2c4d31d9134e2584f84478e436177ded2",
+      "data": {
+        "title": "CVE-2027-26666",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Sastra Addons & Themes Sastra Essential Addons for Elementor sastra-essential-addons-for-elementor allows Code Injection.This issue affects Sastra Essential Addons for Elementor: from n/a before 1.0.40.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T08:18:02.117",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/sastra-essential-addons-for-elementor/vulnerability/wordpress-sastra-essential-addons-for-elementor-plugin-1-0-40-content-injection-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2027-26667",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T08:18:02.150",
+      "updated_at": "2027-01-01T08:18:02.303",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "ce76a6a0382571fcd632acf160b3cf9403fdbb852bb1de703a17fd0b4d59aa55",
+      "data": {
+        "title": "CVE-2027-26667",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in wpWax Directorist directorist allows Code Injection.This issue affects Directorist: from n/a before 8.13.3.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 4.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T08:18:02.303",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/directorist/vulnerability/wordpress-directorist-plugin-8-13-3-content-injection-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2027-26668",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T08:18:02.333",
+      "updated_at": "2027-01-01T08:18:02.483",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "5a9a6263b914b6175b24286b404cf1f07c8ebc0b0991d47b0afb228c22655091",
+      "data": {
+        "title": "CVE-2027-26668",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Justin Nealey DesignSetGo designsetgo allows Code Injection.This issue affects DesignSetGo: from n/a before 2.11.5.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T08:18:02.483",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/designsetgo/vulnerability/wordpress-designsetgo-plugin-2-11-5-content-injection-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2027-26669",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T08:18:02.513",
+      "updated_at": "2027-01-01T08:18:02.660",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "08b2c9feb2c5f61c2e31586eb2f7f6e824f0c3e76b5e4f20095c9497c09f0ee0",
+      "data": {
+        "title": "CVE-2027-26669",
+        "description": "Missing Authorization vulnerability in Creator LMS Creator LMS creatorlms allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Creator LMS: from n/a before 1.2.28.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 4.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-862"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T08:18:02.660",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/creatorlms/vulnerability/wordpress-creator-lms-plugin-1-2-28-broken-access-control-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2027-26671",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T08:18:02.693",
+      "updated_at": "2027-01-01T08:18:02.837",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "a13bfa1a7b438bb85c95c784f0681d4485cac1219d832cf590106819f988ac06",
+      "data": {
+        "title": "CVE-2027-26671",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Sastra Addons & Themes Sastra Essential Addons for Elementor sastra-essential-addons-for-elementor allows Stored XSS.This issue affects Sastra Essential Addons for Elementor: from n/a before 1.0.40.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 6.5,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-79"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T08:18:02.837",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/sastra-essential-addons-for-elementor/vulnerability/wordpress-sastra-essential-addons-for-elementor-plugin-1-0-40-cross-site-scripting-xss-vulnerability?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2027-26709",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T11:17:44.990",
+      "updated_at": "2027-01-01T11:17:45.337",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "f281b8291284feced8057ca4c438db3c10138028eae0c52924d9e6c0596ec0d2",
+      "data": {
+        "title": "CVE-2027-26709",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Sastra Addons & Themes Sastra Essential Addons for Elementor sastra-essential-addons-for-elementor allows Code Injection.This issue affects Sastra Essential Addons for Elementor: from n/a before 1.0.40.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T11:17:45.337",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/sastra-essential-addons-for-elementor/vulnerability/wordpress-sastra-essential-addons-for-elementor-plugin-1-0-40-content-injection-vulnerability-2?_s_id=cve"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "CVE-2027-26714",
+      "record_type": "vulnerability",
+      "source_ids": [
+        "nvd"
+      ],
+      "published_at": "2027-01-01T11:17:45.463",
+      "updated_at": "2027-01-01T11:17:45.653",
+      "collected_at": "2027-01-01T12:00:37.961Z",
+      "content_hash": "ebb5f9c3e71a9b75306758a668894f70903390d75f541668b9a7a1a7b59d3178",
+      "data": {
+        "title": "CVE-2027-26714",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Justin Nealey DesignSetGo designsetgo allows Code Injection.This issue affects DesignSetGo: from n/a before 2.11.5.",
+        "status": "known",
+        "severity": "medium",
+        "cvss": 5.3,
+        "affected_products": [],
+        "affected_product_details": [],
+        "weaknesses": [
+          "CWE-80"
+        ],
+        "affected_versions": [],
+        "affected_versions_checked_for_updated_at": "2027-01-01T11:17:45.653",
+        "references": [
+          "https://patchstack.com/database/wordpress/plugin/designsetgo/vulnerability/wordpress-designsetgo-plugin-2-11-5-content-injection-vulnerability-2?_s_id=cve"
         ]
       }
     }
